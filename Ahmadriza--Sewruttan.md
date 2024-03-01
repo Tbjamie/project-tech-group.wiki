@@ -6,6 +6,6 @@ Om de data op te slaan en in ons geval de data voor het aanmaken van de gebruike
 
 **Leermomenten:**
 
-Goed kijken naar het JSON bestand om zo de juiste data aan te spreken
-In de API als je een POST request stuurt de code in de juiste formaat te schrijven
-.then en .catch gebruiken bij een foutmelding of als het succesvol is gegaan
+* Goed kijken naar het JSON bestand om zo de juiste data aan te spreken
+* In de API als je een POST request stuurt de code in de juiste formaat te schrijven
+* .then en .catch gebruiken bij een foutmelding of als het succesvol is gegaan
