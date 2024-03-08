@@ -1,6 +1,6 @@
 ## FEEDBACK SESSIE WEEK 1:
 
-  ### DINGEN GEDAAN:
+### DINGEN GEDAAN:
 
 - Concept bedacht
 - Miro concept uitgewerkt
