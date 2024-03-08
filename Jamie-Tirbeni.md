@@ -35,20 +35,25 @@ Ik ben na de feedback sessie meteen aan de slag gegaan met mijn vragen die beant
 ### DINGEN GEDAAN:
 
 * Home pagina aangemaakt
-* 
+* Inloggen
+* Custom 404 & 500 pagina aangemaakt
 
 
 ### OVER TEAM:
 
-* Samenwerking gaat tot nu toe goed
+* Samenwerking gaat nog steeds goed
+* Taken worden goed verdeeld
+* Iedereen vraagt goed om hulp als dat nodig is
 
 
 ### VRAGEN:
 
-* Hoe kan ik een project met backend doen als ik met git werk (een docent had gezegd dat backend niet werkt met GitHub)
+* (TBD)
 
 
 ### NA FEEDBACK SESSIE:
+
+* (TBD)
 
 
 
