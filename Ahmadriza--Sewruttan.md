@@ -1,4 +1,4 @@
-# Week 26/02-30/03
+# **# Week 3**
 
 Deze week ben ik bezig geweest met het onderwerp “formulieren” en de opdrachten ervan gemaakt . En daarnaast heb ik ook de verdieping stof bestudeert en deels gemaakt van het animeren in de frontend. Ik heb geleerd hoe je met de data api contact kunt maken en een GET request en POST request kunt doen. Hierbij was het belangrijk om eerst goed de JSON bestand te bestuderen omdat je dan makkelijk de data kunt opvragen die je zou willen.
 
@@ -9,3 +9,13 @@ Om de data op te slaan en in ons geval de data voor het aanmaken van de gebruike
 * Goed kijken naar het JSON bestand om zo de juiste data aan te spreken
 * In de API als je een POST request stuurt de code in de juiste formaat te schrijven
 * .then en .catch gebruiken bij een foutmelding of als het succesvol is gegaan
+
+
+**Week 4**
+
+Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Hiervoor ben ik begonnen met basic html en css te schrijven. Ik was bezig met het filter gedeelte. Hiervoor had ik eerst uitgezocht wat voor filters er allemaal zijn en welke filters handig zijn voor mijn future. Als eerst had ik een range slider gemaakt voor de leeftijd categorie en buttons voor de genres. Na het maken van mijn 1e versie vroeg ik feedback aan een van mijn teamgenoten. Uit het feedback kwam naar voren dat het beter is om de leeftijdscategorie met buttons te maken en de taal en genres met een dropdown te maken omdat we in de API veel genres en landen hebben.
+
+Wat is allemaal gelukt deze week:
+* 1e versie te maken van mijn future
+* Onderzoek gedaan naar de mogelijkheden voor het filteren
+* Feedback gevraagd en deels al verwerkt
