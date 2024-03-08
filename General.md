@@ -1,5 +1,6 @@
 # Algemene wiki
 
+![Idee](https://github.com/Tbjamie/project-tech-group/assets/150698950/11a5a7e9-67ce-4dc4-8956-edaf871d80c3)
 
 Brainstormen concepten
 
