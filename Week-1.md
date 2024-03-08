@@ -1,0 +1,3 @@
+**- Week 1**
+
+In de aanvangsweek van het project werd het onderwerp geïntroduceerd en kregen we een overzicht van wat we kunnen verwachten. Daarnaast kregen we uitleg over de concepten van backend en frontend. We moesten ook alvast nadenken over onze voorkeur voor backend of frontend. Na deze kennismaking gingen we individueel aan de slag met JavaScript-opdrachten. Ik had weining problemen met de opdrachten, soms moest ik wat vragen stellen, maar ik slaagde erin om bijna alle opdrachten tijdens de les af te ronden.
