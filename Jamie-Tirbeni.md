@@ -32,7 +32,7 @@ Ik ben na de feedback sessie meteen aan de slag gegaan met mijn vragen die beant
 
 ## FEEDBACK SESSIE WEEK 2:
 
-  ### DINGEN GEDAAN:
+### DINGEN GEDAAN:
 
 - Concept bedacht
 
