@@ -15,3 +15,16 @@ Aan het einde van week 2 moesten we beslissen of we ons wilden specialiseren in 
 Tijdens de eerste les van week 3 hebben we kennis gemaakt met de database en de Postman-extensie gebruikt. Als groep kregen we van de docent onze eigen database toegewezen. Aan het begin wist ik niet precies hoe ik Postman moest koppelen aan de gebruikte host, maar ik vroeg hulp aan mijn teamgenoten en zij hielpen me hiermee. Ik kon mijn eigen wachtwoord en gebruikersnaam invoeren met behulp van de POST, en dit werd vervolgens weergegeven in GET-verzoeken. Als huiswerk kregen we de opdracht om een formulier te maken met alleen CSS en HTML. Dit was geen moeilijke taak, dus ik had het snel af. Vervolgens moesten we de Fetch API en de Post API toepassen op het gemaakte formulier. Een teamlid had al de CSS en HTML voor de app gemaakt, wij pasten daar de Fetch API en Post API op toe en koppelden deze aan de database.
 
 In de laatste les van week 3 hebben we de taken verdeeld en is iedereen begonnen met het schrijven van zijn eigen code. Er werd een aparte stylesheet gemaakt om de algemene huisstijl bij te houden.
+
+**- Week 4**
+
+In week 4 kregen we te horen dat we gebruik mochten maken van libraries. Ik heb ten eerste de gegeven oefen opdrachten gemaakt en hier had ik weinig problemen mee. Voor de homepagina wilde ik een carousel gebruiken. Ik heb op de website van Swiperjs gezocht naar de perfecte carousel voor de pagina en dit heb ik proberen toe te passen op de pagina. Ik heb de stappen stap voor de stap gevolgd, maar er kwam geen carousel. Ik heb daarna heel goed gekeken naar de oefen opdracht en de uitwerkingen en dit proberen na te maken, maar de carousel werkte nog steeds niet. Ik heb steeds de code aangepast omdat het niet werkte en meerdere malen geprobeerd het werkend te krijgen. Ik heb uiteindelijk gekeken naar de console of er foutmeldingen waren. De console gaf twee fout meldingen aan. 
+
+index.html:90 GET http://127.0.0.1:5501/home.js net::ERR_ABORTED 404 (Not Found)
+
+
+index.html#:1 Refused to execute script from 'http://127.0.0.1:5501/home.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled.
+
+Vragen: 
+- Wat geeft de foutmelding precies aan?
+- Hoe kan ik dit probleem oplossen, zodat mijn javaScript wel verbindt?
