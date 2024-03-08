@@ -1,7 +1,5 @@
 # Algemene wiki
 
-![Idee](https://github.com/Tbjamie/project-tech-group/assets/150698950/11a5a7e9-67ce-4dc4-8956-edaf871d80c3)
-
 Brainstormen concepten
 
 Concept 1 Gamen:
@@ -24,6 +22,10 @@ Concept 2 Series/films:
 Concept 3 studeren:
 
 Concept 4 Restaurants:
+
+
+Idee uitwerking in een sitemap:
+![Idee](https://github.com/Tbjamie/project-tech-group/assets/150698950/11a5a7e9-67ce-4dc4-8956-edaf871d80c3)
 
 Week 2
 
