@@ -27,6 +27,10 @@ Concept 4 Restaurants:
 Idee uitwerking in een sitemap:
 ![Idee](https://github.com/Tbjamie/project-tech-group/assets/150698950/11a5a7e9-67ce-4dc4-8956-edaf871d80c3)
 
+1e Low-FI schermen uitgewerkt in XD
+![wireframeLowfi](https://github.com/Tbjamie/project-tech-group/assets/150698950/55de3d8e-f657-4d2f-a355-b62b1583236d)
+
+
 Week 2
 
 In de tweede week werden teams gevormd. De back-enders leerden meer over het back-end systeem, terwijl de front-enders schetsen en wireframes maakten voor het app-concept, waarbij ze nadachten over stijl en gebruikerservaring.
