@@ -56,5 +56,7 @@ Ik ben na de feedback sessie meteen aan de slag gegaan met mijn vragen die beant
 * (TBD)
 
 
+## FEEDBACK SESSIE WEEK 3:
+
 
 
