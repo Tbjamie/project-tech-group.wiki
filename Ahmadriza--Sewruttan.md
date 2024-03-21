@@ -25,7 +25,7 @@ Wat is allemaal gelukt deze week:
 
 
 # **Week 5**
-* Oriënteren en begrijpen: Deze week was ik bezig om de data op te halen van het json bestand en toe te passen in mijn filters (genre en taal). Hiervoor ging ik eerst het json bestand bestuderen en kijken welke data ik nodig heb en hoe deze gestructureerd was.
+* Oriënteren en begrijpen: Deze week was ik bezig om de data op te halen van het json bestand en toe te passen in mijn filters (genre en taal). Hiervoor ging ik eerst het json bestand bestuderen en kijken welke data ik nodig heb en hoe deze gestructureerd was zodat ik het later juist kon aanroepen in mijn JS.
 
 * Prototypen en uitwerken: Na ik het bestand goed bestudeerd had kon ik nu in mijn JS file de code schrijven. Eerst had ik een fetch functie aangemaakt die connectie maakt met de json bestand. Daarna de code geschreven dat ik de genres in mijn dropdown wil hebben. Vervolgens had ik de dropdown gemanipuleerd en daar een VAR van gemaakt om deze later aan te roepen.
 
