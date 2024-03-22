@@ -9,4 +9,4 @@ Ik vind dat wij een goed teamspirit hebben we hebben goede communicatie en zijn 
 Hoe kan je een nav bar pagina linken met een html bestand?
 
 # WEEk 4
-In week 4
+In week 4 ben ik eerst gaan zoeken naar game libraries maar ik kon niet veel vinden en als ik ze kon vinden waren ze gehashes of niet totaal. Dus hebben we besloten om zelf er een te maken in een json bestand 
