@@ -28,3 +28,7 @@ index.html#:1 Refused to execute script from 'http://127.0.0.1:5501/home.js' bec
 Vragen: 
 - Wat geeft de foutmelding precies aan?
 - Hoe kan ik dit probleem oplossen, zodat mijn javaScript wel verbindt?
+
+**- Week 5**
+
+**- Week 6**
