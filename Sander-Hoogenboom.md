@@ -8,5 +8,13 @@ Ik vind dat wij een goed teamspirit hebben we hebben goede communicatie en zijn 
 ## VRAGEN
 Hoe kan je een nav bar pagina linken met een html bestand?
 
-# WEEk 4
-In week 4 ben ik eerst gaan zoeken naar game libraries maar ik kon niet veel vinden en als ik ze kon vinden waren ze gehashes of niet totaal. Dus hebben we besloten om zelf er een te maken in een json bestand 
+# WEEK 4
+In week 4 ben ik eerst gaan zoeken naar game libraries maar ik kon niet veel vinden en als ik ze kon vinden waren ze gehashes of niet totaal. Dus hebben we besloten om zelf er een te maken in een json bestand. Ik heb eerst even opgeschreven welke data we willen hebben, daarna ben ik met Camil bezig geweest om een format te maken voor een paar games. Na het format te hebben hebben we aan ChatGPT gevraagd om het format intevullen voor 50 games. Toen we eenmaal een goede start hadden hebben we een paar dingen aangepast (zoals meerdere genres in arrays zetten en leeftijden aanpassen). Toen heb ik voor alle games fotos gevonden en het juiste pad in de json gezet.
+
+## SAMENWERKING
+De samenwerking gaat nogsteeds erg goed, als iemand hulp nodig heeft geven wij allemaal input zodat Jamie niet constant moet helpen.
+
+## LEERDOELEN
+Ik heb nu een goed begrip van hoe je een json bestand opzet en hoe het formaat het best werkt.
+
+#WEEK 5
