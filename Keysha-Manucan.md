@@ -30,5 +30,20 @@ Vragen:
 - Hoe kan ik dit probleem oplossen, zodat mijn javaScript wel verbindt?
 
 **- Week 5**
+In deze week heb ik de homepagina van de app proberen af te maken, hierbij heb ik alle sliders en carousels werkend gekregen. Aan de carousel is een kleine automatische animatie toegevoegd. Ook heb ik de json file gelinkt gekregen aan de html om de benodige data te verkrijgen aan de sliders. De homepagina was hierna grotendeels af. In deze week moest ik vooral veel inhalen omdat ik in week 4 voor een lange tijd ziek was. 
+
+Leermoment: 
+- Hoe je een json file verbindt met de html en de data uit een json file kan halen. 
+
+Feedback: 
+- Toch nog iets doen met sorteren of filteren
 
 **- Week 6**
+Ik heb vooral gewerkt aan de loadingscreen animatie. De basis animatie kon ik in codepen vinden, dit heb ik gebruikt en mijn eigen code en style aan toegepast. Nadat de gewenste uiterlijk was verkregen, heb ik de de loadingscreen toegepast op de homepagina. De loadingscreen krijg je te zien voordat de homepagina inlaadt. 
+
+probleem: 
+Het enige probleem waar ik tegenaan liep was dat de loadingscreen bovenaan de pagina verscheen en de rest van de main van de homepagina nog steeds te zien was. De gewenste product was een homepagina waarbij alleen de loading screen eerst over de hele pagina te zien is en de homepagina pas daarna. Ik probeerde eerst zelf het probleem op te lossen, maar het werkte niet. Ik heb mijn teamgenoten om hulp gevraagd en zij gaven mij mogelijke oplossingen, maar ook dit werkte niet. Ik besloot om aan Michael hulp te vragen en heb het samen met hem werkend gekregen. 
+
+Leermoment: 
+- Hulp vragen aan teamgenoten of docent als ik ergens vastloop
+
