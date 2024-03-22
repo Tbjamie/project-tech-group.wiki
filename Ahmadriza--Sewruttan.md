@@ -47,5 +47,19 @@ Na ik het bestand goed bestudeerd had en een eerste schets had gemaakt kon ik nu
 
 
 ### Evalueren:
+Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik voor de taal een API kan zoeken of ook een JSON bestand zodat ik het op hetzelfde manier kan gebruiken als de genre JSON bestand.
+
+
+# Week 6
+### Oriënteren en begrijpen: 
+Deze week was ik bezig om de data van de gefilterde users alvast een lay-out te geven en het te laten zien met JS via fetch. Hiervoor had ik eerst naar verschillende voorbeelden gekeken hoe andere soortgelijke apps/sites het doen zodat ik inspiratie had gekregen en vanuit daar verder kon gaan.
+
+### Verbeelden en conceptualiseren:
+Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de structuur en lay-out eruit wil laten zien. 
+
+### Prototypen en uitwerken: 
+Na ik een schets had gemaakt kon ik het nu coderen. Eerst was ik begonnen met het maken van een test JSON bestand met een paar elementen omdat de database nog niet klaar was. Vervolgens had ik met fetch voor de 3e section (aanbevolen users) code geschreven. Hier had ik een VAR gemaakt die verwijst naar de Article en een VAR username die word aangemaakt in de h3. Vervolgens een VAR voor de username.innerText die pakt het element van het JSON bestand die ik had gemaakt en laat het weergeven in de html. vervolgens deze code geschreven     matchSection.append(userArticle) userArticle.append(username) dat het word weergeven in de juiste section die ik eerder had aangemaakt in een VAR. vervolgens heb ik 2x bij een <p> hetzelfde gedaan dus de data van het JSON bestand gehaald. bij 1 <p> en 1 <button> heb ik een innerText gebruikt om eigen tekst ook naar voren te brengen bijv. voor de button een "Add friend" tekst.
+
+### Evalueren:
 Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik de structuur en lay-out kon aanpassen met JS en CSS. Dus de User naam boven vervolgens daaronder "Match based on" en dan de gekozen filters zodat de gebruiker ook een overzicht heeft wat hij had gekozen.
 
