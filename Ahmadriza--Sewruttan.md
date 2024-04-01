@@ -80,6 +80,7 @@ Voor de Fafo games pagina had ik een search future gemaakt waarbij je een game k
 ### Evalueren:
 Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik voor de genre en taal pagina de de selecteer functie kan weg laten anders staat het er dubbel op en dat kan voor de gebruiker verwarring veroorzaken. Maar wel kon het op de antwoorden pagina dat je daar jouw antwoorden kunt inzien en kunt aanpassen.
 
+En omdat ik nu alles in losse html pagina's had was de feedback om het in een html pagina te maken en het aan te roepen met JS via de DOM.
 
 
 
