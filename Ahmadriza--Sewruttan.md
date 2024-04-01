@@ -63,3 +63,23 @@ Na ik een schets had gemaakt kon ik het nu coderen. Eerst was ik begonnen met he
 ### Evalueren:
 Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik de structuur en lay-out kon aanpassen met JS en CSS. Dus de User naam boven vervolgens daaronder "Match based on" en dan de gekozen filters zodat de gebruiker ook een overzicht heeft wat hij had gekozen.
 
+
+# Week 7
+### Oriënteren en begrijpen: 
+Omdat we nog geen echte future hadden van het matchen van de users, hadden we besproken dat ik dat ging ontwikkelen. Omdat deze future meer relevant was voor onze app had ik mijn andere future (gefilterde users) gelaten. Om een concept te bedenken ging ik eerst inspiratie opdoen op het internet om zo tot ideeën te komen.
+
+### Verbeelden en conceptualiseren:
+Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de structuur en lay-out eruit wil laten zien. 
+
+### Prototypen en uitwerken: 
+Na ik een schets had gemaakt kon ik het nu coderen. Eerst was ik begonnen met het maken met basic html en css te schrijven voor de genre, taal, faro game en antwoorden pagina. Denk hierbij aan: Sections, Articles, H1, H2.., P, Buttons etc. Omdat ik voor mijn vorige future al een dropdown had gemaakt voor de genre en taal met de fetch functie kon ik dat gewoon kopiëren en alleen aanpassen in de een ander stijl d.m.v. css. Ook had ik toegevoegd dat als je een genre of taal heb gekozen dat het dan tevoorschijn komt op een button zodat je die ook weer kunt deslecteren dit had ik gedaan omdat het dan ook consistent twas met de discover pagina.
+
+Voor de Fafo games pagina had ik een search future gemaakt waarbij je een game kunt intypen die word opgehaald van de database. Ik heb er ook voor gezorgd dat alle games niet zichtbaar zijn in het begin met display none. Alleen als je een stukje van het woord type dat er dan al resultaten komen. Ook heb ik toegevoegd dat als je een game heb opgericht dat je het later kan zien in de searchbar wat je allemaal had opgezocht.
+
+
+### Evalueren:
+Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik voor de genre en taal pagina de de selecteer functie kan weg laten anders staat het er dubbel op en dat kan voor de gebruiker verwarring veroorzaken. Maar wel kon het op de antwoorden pagina dat je daar jouw antwoorden kunt inzien en kunt aanpassen.
+
+
+
+
