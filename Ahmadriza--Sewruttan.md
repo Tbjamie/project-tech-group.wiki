@@ -21,7 +21,7 @@ Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Ik was bez
 ### Verbeelden en conceptualiseren: 
 De volgende stap was om een eerste schets te maken hoe ik de filter wil hebben qua lay-out en structuur dus hiervoor had ik in XD een schets gemaakt.
 
-<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 19 14" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/31a0cf46-b3cc-4e3f-b92f-b5947b5d74dd">
+<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 24 17" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/7ad5194f-ce3a-49df-8d49-6e815ff41946">
 
 
 
@@ -65,6 +65,8 @@ Deze week was ik bezig om de data van de gefilterde users alvast een lay-out te 
 ### Verbeelden en conceptualiseren:
 Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de structuur en lay-out eruit wil laten zien. 
 
+<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 19 14" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/31a0cf46-b3cc-4e3f-b92f-b5947b5d74dd">
+
 ### Prototypen en uitwerken: 
 Na ik een schets had gemaakt kon ik het nu coderen. Eerst was ik begonnen met het maken van een test JSON bestand met een paar elementen omdat de database nog niet klaar was. Vervolgens had ik met fetch voor de 3e section (aanbevolen users) code geschreven. Hier had ik een VAR gemaakt die verwijst naar de Article en een VAR username die word aangemaakt in de h3. Vervolgens een VAR voor de username.innerText die pakt het element van het JSON bestand die ik had gemaakt en laat het weergeven in de html. vervolgens deze code geschreven     matchSection.append(userArticle) userArticle.append(username) dat het word weergeven in de juiste section die ik eerder had aangemaakt in een VAR. vervolgens heb ik 2x bij een "P" hetzelfde gedaan dus de data van het JSON bestand gehaald. Bij 1 "P" en 1 button heb ik een innerText gebruikt om eigen tekst ook naar voren te brengen bijv. voor de button een "Add friend" tekst.
 
@@ -78,6 +80,9 @@ Omdat we nog geen echte future hadden van het matchen van de users, hadden we be
 
 ### Verbeelden en conceptualiseren:
 Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de structuur en lay-out eruit wil laten zien. 
+
+<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 25 31" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/798a3d60-4e6c-4a40-9aef-83a9407376f8">
+
 
 ### Prototypen en uitwerken: 
 Na ik een schets had gemaakt kon ik het nu coderen. Eerst was ik begonnen met het maken met basic html en css te schrijven voor de genre, taal, faro game en antwoorden pagina. Denk hierbij aan: Sections, Articles, H1, H2.., P, Buttons etc. Omdat ik voor mijn vorige future al een dropdown had gemaakt voor de genre en taal met de fetch functie kon ik dat gewoon kopiëren en alleen aanpassen in de een ander stijl d.m.v. css. Ook had ik toegevoegd dat als je een genre of taal heb gekozen dat het dan tevoorschijn komt op een button zodat je die ook weer kunt deslecteren dit had ik gedaan omdat het dan ook consistent twas met de discover pagina.
