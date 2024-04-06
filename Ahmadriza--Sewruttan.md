@@ -81,7 +81,7 @@ Omdat we nog geen echte future hadden van het matchen van de users, hadden we be
 ### Verbeelden en conceptualiseren:
 Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de structuur en lay-out eruit wil laten zien. 
 
-<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 25 31" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/798a3d60-4e6c-4a40-9aef-83a9407376f8">
+<img width="350" alt="Scherm­afbeelding 2024-04-06 om 16 25 31" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/798a3d60-4e6c-4a40-9aef-83a9407376f8">
 
 
 ### Prototypen en uitwerken: 
