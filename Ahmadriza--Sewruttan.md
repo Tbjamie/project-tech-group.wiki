@@ -21,7 +21,7 @@ Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Ik was bez
 ### Verbeelden en conceptualiseren: 
 De volgende stap was om een eerste schets te maken hoe ik de filter wil hebben qua lay-out en structuur dus hiervoor had ik in XD een schets gemaakt.
 
-<img width="80" alt="Scherm­afbeelding 2024-04-06 om 16 19 14" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/31a0cf46-b3cc-4e3f-b92f-b5947b5d74dd">
+<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 19 14" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/31a0cf46-b3cc-4e3f-b92f-b5947b5d74dd">
 
 
 
