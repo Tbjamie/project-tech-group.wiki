@@ -46,6 +46,10 @@ Deze week was ik bezig om de data op te halen van het json bestand en toe te pas
 ### Verbeelden en conceptualiseren:
 Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de structuur en lay-out eruit wil laten zien. 
 
+<img width="150" alt="Scherm­afbeelding 2024-04-06 om 16 22 36" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/5d217b6b-9c36-4426-973a-b6e2f2ae24ca">
+
+
+
 ### Prototypen en uitwerken: 
 Na ik het bestand goed bestudeerd had en een eerste schets had gemaakt kon ik nu in mijn JS file de code schrijven. Eerst had ik een fetch functie aangemaakt die connectie maakt met de json bestand. Daarna de code geschreven dat ik de genres in mijn dropdown wil hebben. Vervolgens had ik de dropdown gemanipuleerd en daar een VAR van gemaakt om deze later aan te roepen. Nu ik een stukje verder was gekomen met het schrijven van de code liep ik ergens tegen aan namelijk: de data was zichtbaar maar het was niet in mijn dropdown dus iets was in de code niet goed gegaan. Na een paar keer proberen om het probleem zelf op te lossen vroeg ik een van mijn teamgenoten om hulp en hij legde mij uit wat ik verkeerd had gedaan namelijk: dat ik in mijn html de articles niet hoeft te maken en ik het kan aanmaken in mijn JS, verder had ik een createElement moeten maken voor de "option" om het in de dropdown te laten zien.
 
