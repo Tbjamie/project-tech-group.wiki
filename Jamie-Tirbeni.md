@@ -55,6 +55,84 @@ In deze tweede week zijn we vooral bezig geweest met het leren van de basis van 
 
 ### Wat heb ik gedaan?
 
+In week 3 begonnen we met het kiezen tussen Frontend of Backend!
+Ik heb toen gekozen om dit blok aan de slag te gaan met de **Backend**.
+Nadat iedereen zijn keuze had doorgegeven mochten wij groepjes maken, die ongeveer evenveel Frontenders als Backenders had.
+Ik ben uiteindelijk terechtgekomen in **Team 4** (Jamie, Camil, Ahmadriza, Sander, Keysha).
+
+Toen zijn wij aan de slag gegaan met het vormen van ons concept en met de regels vaststellen voor dit project.
+Het brainstormen voor dit project deden wij in miro:
+
+![Screenshot 2024-04-07 at 22 51 47](https://github.com/Tbjamie/project-tech-group/assets/144114217/7a329da4-b4e2-4a07-aada-f8bb982f4d5f)
+
+![Screenshot 2024-04-07 at 22 52 32](https://github.com/Tbjamie/project-tech-group/assets/144114217/66eddda7-c239-423d-9db7-7ab057f9e021)
+
+Uiteindelijk zijn wij gegaan voor een game matching website, omdat wij daar allemaal een passie voor hebben!
+
+Toen heb ik een groeps GitHub repository aangemaakt (deze repo):
+
+![Screenshot 2024-04-07 at 22 54 59](https://github.com/Tbjamie/project-tech-group/assets/144114217/c625b3fd-d596-4811-91e7-67487d79b68b)
+
+Toen dit eenmaal gebeurd was hebben wij in GitHub een taakverdeling gemaakt en regels opgesteld. (P.s. Ik was vergeten aan het begin een screenshot te maken dus vandaar deze.)
+
+**Taakverdeling:**
+
+![Screenshot 2024-04-07 at 22 56 00](https://github.com/Tbjamie/project-tech-group/assets/144114217/2bd0082d-f9b8-4c0d-ac92-ddc0fbe2dfaa)
+
+![Screenshot 2024-04-07 at 22 57 09](https://github.com/Tbjamie/project-tech-group/assets/144114217/21168194-04b6-4401-a921-a0a35e6ad320)
+
+
+**Regels:**
+
+![Screenshot 2024-04-07 at 22 57 54](https://github.com/Tbjamie/project-tech-group/assets/144114217/5341407c-3517-4cce-a43b-285d60467595)
+
+![Screenshot 2024-04-07 at 22 58 13](https://github.com/Tbjamie/project-tech-group/assets/144114217/7c3ec156-e323-49bf-9015-e006760620ea)
+
+![Screenshot 2024-04-07 at 22 58 35](https://github.com/Tbjamie/project-tech-group/assets/144114217/ae09d0d8-2b9b-442a-b5ef-08830e768c89)
+
+Ook hebben we het deze week gehad over:
+
+* Routes
+* Static
+* Templates
+* Formulieren basis
+* Login met JSON
+* Formulieren verwerken met Node.js en DB
+
+Daarnaast hadden we deze week tijd om als groepje aan de opdracht te werken en hadden we de eerste feedback sessie.
+Deze ging als volgt:
+
+### Feedback sessie:
+
+#### Dingen gedaan:
+
+* Concept bedacht
+* Miro concept uitgewerkt
+* Gekozen voor backend
+* Backend en frontend oefeningen gedaan
+* Planning gemaakt/rollen verdeeld
+* GitHub repository opgezet + bestanden toegevoegd
+* Regels bedacht (Algemene, codeer, commit messages etc.)
+
+
+#### Over team:
+
+* Samenwerking gaat tot nu toe goed
+* Communicatie gaat goed (We stellen elkaar vragen en helpen elkaar etc.)
+* We hebben een goede combinatie van frontend en backend in ons team 
+
+
+#### Vragen:
+
+* Hoe kan ik een project met backend doen als ik met git werk (een docent had gezegd dat backend niet werkt met GitHub)
+* Welke dingen moet je ook alweer allemaal installeren? (NPM init > NPM install node > NPM install express > NPM install ejs > NPM install dotenv > NPM install mongodb)
+
+
+#### Na feedback sessie:
+
+Ik ben na de feedback sessie meteen aan de slag gegaan met mijn vragen die beantwoord waren en toen ben ik begonnen aan het koppelen van de database.
+
+
 ### Welke competenties horen hierbij?
 
 ## Week 4
@@ -87,36 +165,7 @@ In deze tweede week zijn we vooral bezig geweest met het leren van de basis van 
 
 ### Welke competenties horen hierbij?
 
-## FEEDBACK SESSIE WEEK 1:
 
-### DINGEN GEDAAN:
-
-* Concept bedacht
-* Miro concept uitgewerkt
-* Gekozen voor backend
-* Backend en frontend oefeningen gedaan
-* Planning gemaakt/rollen verdeeld
-* GitHub repository opgezet + bestanden toegevoegd
-* Regels bedacht (Algemene, codeer, commit messages etc.)
-
-
-### OVER TEAM:
-
-* Samenwerking gaat tot nu toe goed
-* Communicatie gaat goed (We stellen elkaar vragen en helpen elkaar etc.)
-* We hebben een goede combinatie van frontend en backend in ons team 
-
-
-### VRAGEN:
-
-* Hoe kan ik een project met backend doen als ik met git werk (een docent had gezegd dat backend niet werkt met GitHub)
-* Welke dingen moet je ook alweer allemaal installeren? (NPM init > NPM install node > NPM install express > NPM install ejs > NPM install dotenv > NPM install mongodb)
-
-
-### NA FEEDBACK SESSIE:
-
-
-Ik ben na de feedback sessie meteen aan de slag gegaan met mijn vragen die beantwoord waren en toen ben ik begonnen aan het koppelen van de database.
 
 
 ## FEEDBACK SESSIE WEEK 2:
