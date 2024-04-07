@@ -60,6 +60,19 @@ Na nog wat onderzoek hebben we besloten om zelf samen met Sander een API te make
 
 We hebben per game bepaald welke data we wilde hebben. We hebben er bijvoorbeeld voor gekozen om handmatig de afbeeldingen van de games in een mapje te stoppen net zoals het logo van de launcher waar de game beschikbaar is. Door dit zo te doen is het later makkelijker om de afbeeldingen bij de games te zetten. Dit kunnen we later namelijk doen door in de javascript wanneer we een Image maken de src de waarder van de afbeelding te geven. 
 
+vervolgens heb ik ervoor gezorgd dat de data die in de JSON staan wordt getoond en dat hij voor elk object een article aanmaakt op de pagina. Ik heb gekozen om een article te gebruiken om dat die overzichtelijk en in mijn opinie makkelijker aan te passen i.p.v. LI items en UL's. 
+
+<img width="495" alt="arcitle" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/35bd6031-42bd-4bed-bd79-98e905c3d420">
+
+Ik heb hier een Foreach aangemaakt in de fetch functie. Dus dat betekend dat hij voor elk object in de JSON de volgende elementen aanmaakt. 
+- <a> hier kan ik de gebruiker doorverwijzen naar een andere pagina wanneer er op wordt geklikt
+- <article> 
+- <h3> voor de titel van de game
+- <img>(waarvan hij vervolgens het pad van de src aanpast) 
+ Dit was het resultaat hiervan.
+
+<img width="356" alt="discover" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/d0091624-7e3e-4c58-9c1e-faf0e662ce53">
+
 Aan het einde van week5 ben ik gaan kijken naar een mogelijke oplossing voor de filterfunctie die wij in de app willen verwerken.
 De filterfuncie moet voldoen aan de volgende voorwaarden.
 -filteren op genre
@@ -70,6 +83,7 @@ De filterfuncie moet voldoen aan de volgende voorwaarden.
 # Week 6 
 ## Het bouwen van de filterfunctie
 Dit is de week dat ik ben begonnen met het maken van de filterfunctie, ik ben me als eerste gaan focussen op het filteren op 1 genre zodat ik dat later kan aanpassen dat het mogelijk is om meerder filters tegelijkertijd te activeren. 
+
 
 
 
