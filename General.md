@@ -19,9 +19,22 @@ interactie
 
 Concept 2 Series/films:
 
+Begin met het kiezen van een streamingplatform waarop je series en films wilt bekijken, zoals Netflix, Disney+, Amazon Prime Video, etc. Kies het genre dat je graag wilt bekijken, zoals actie, komedie, drama, horror, sciencefiction, romantiek, etc.
+Selecteer het gewenste tijdstip waarop je van plan bent om te kijken, bijvoorbeeld 'avond', 'weekend', 'na het werk', 'tijdens lunchpauze', etc.
+
+Op basis van deze selecties krijg je aanbevelingen voor series en films die beschikbaar zijn op het door jou gekozen platform, binnen het door jou gekozen genre, en die passen bij het opgegeven tijdstip. Dit kan je helpen bij het vinden van iets nieuws en leuks om te kijken, afgestemd op jouw voorkeuren en beschikbare tijd.
+
 Concept 3 studeren:
+Selecteer het onderwerp waarover je wilt studeren, bijvoorbeeld wiskunde, geschiedenis, biologie, programmeren, etc. Geef aan welke leerstijl het beste bij je past, zoals videolessen, interactieve cursussen, geschreven samenvattingen, oefenproblemen, etc. Kies het tijdstip waarop je wilt studeren, zoals 'ochtend', 'middag', 'avond', 'weekend', etc.
+
+Op basis van deze keuzes ontvang je studieaanbevelingen die passen bij het door jou gekozen onderwerp en leerstijl, en die beschikbaar zijn op het door jou gewenste tijdstip. Dit kan variëren van online cursussen en videolessen tot geschreven materiaal en interactieve oefeningen. Zo kun je effectiever en gerichter studeren op een manier die bij jouw voorkeuren past.
+
 
 Concept 4 Restaurants:
+
+Selecteer je voorkeur voor een bepaald type keuken, zoals Italiaans, Japans, Mexicaans, Indiaas, veganistisch, etc. Geef je Locatie: Voer je huidige locatie in of kies een specifieke buurt of stad waar je wilt gaan eten. Selecteer het type gelegenheid, zoals een romantisch diner, een informele lunch, een familiediner, een snelle hap, etc.
+
+Op basis van deze criteria ontvang je aanbevelingen voor restaurants die passen bij jouw culinaire voorkeur, locatie en de gelegenheid waarvoor je zoekt. Dit kan je helpen bij het ontdekken van nieuwe eetgelegenheden die aansluiten bij jouw smaak en situatie, of het nu gaat om een speciale avond uit of gewoon een snelle hap in de buurt.
 
 
 Idee uitwerking in een sitemap:
