@@ -38,7 +38,7 @@ Na een goed concept van vorige week ben ik nu met code aan de slag gegaan. Ik he
 
 Er was hier wel een klein probleem dat eigenlijk niets meer werkte, maar dat was snel opgelost door mijn script op de juiste plek te zetten.
 
-<img width="425" alt="Zonder defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/0542c3b3-de91-4f97-9ea0-c0792ef1eca8">
+<img width="425" alt="Zonder defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/2b1b6d06-bd50-4cc8-b345-cd2c5b0d9523">
 <img width="425" alt="Met defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/5e1dd9d9-1557-428f-950f-8708869573d8">
 
 (Het enige wat hier niet klopte was "defer", best leuk dat ik beide docenten om hulp heb gevraagd.)
