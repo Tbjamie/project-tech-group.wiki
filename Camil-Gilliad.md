@@ -37,4 +37,8 @@ Het uiteindelijke idee is GameSphere geworden. GameSphere wordt een app waarin m
 Doordat GameSphere er is kan de hoeft de gebruiker niet meer van de een naar de andere store om verschillende games te bezichtigen. 
 GameSphere zal ook een Forum functie hebben waar de gebruiker vragen, ideeën en andere inzichten kan delen met anderen. 
 
+## De designs voor GameSphere 
+
  
+<img width="1194" alt="designsGameShpere" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/bfea8bda-738f-40f3-8b59-bba0328542e6">
+
