@@ -7,7 +7,7 @@ formulier maken.
 
 
 # week 2 (oriënteren en begrijpen)
-tijdens week 2 heb ik me verder verdiept in de fetch functie en hebben ik de formulieren die we hebben moeten maken( inloggen en registeren).
+Tijdens week 2 heb ik me verder verdiept in de fetch functie en hebben ik de formulieren die we hebben moeten maken( inloggen en registeren).
 werken gemaakt. Dit was een opdracht om ons kennis te laten maken met de GET en POST functies in javascript.
 ## Wat is Get en wat is Post?
 
@@ -97,4 +97,33 @@ Daarna was het de opdracht om de buttons klikbaar te maken. Dit heb ik zo gedaan
 <img width="975" alt="buttonstech" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/c2ace536-8980-4a39-b557-96a00fdfa971">
 
 
-Wat ik vervolgens doe is dat ik de via de genre buttons de games met het geselecteerde genre laat op display:block zet en de games die hij moet verbergen op display:none. 
+
+Wanneer een gebruiker op een genreknop klikt, activeert dat een JavaScript-functie die specifiek is ontworpen om de games te filteren op basis van het geselecteerde genre. Deze functie doorloopt alle game-elementen in de JSON en controleert of elk element overeenkomt met het gewenste genre. Als een game overeenkomt met het genre, wordt de CSS-eigenschap `display` ingesteld op `block`, waardoor het zichtbaar wordt voor de gebruiker. Aan de andere kant, als een game niet overeenkomt met het genre, wordt de `display` eigenschap ingesteld op `none`, waardoor het verborgen wordt voor de gebruiker.
+
+Het gebruik van `display: none` zorgt ervoor dat de verborgen games geen ruimte in beslag nemen op de pagina. Op deze manier worden alleen de games weergegeven die relevant zijn voor het geselecteerde genre.
+
+
+Als extra functie heb ik toegevoegd dat wanneer er op een button van het genre buiten het filtermenu wordt geklikt de filter wordt ge- deselecteerd. 
+
+<img width="747" alt="filterremove" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/ddd297e8-ddb0-495f-9ff7-5805baf098d9">
+
+
+# Week 7
+## De detail-pagina
+In deze week heb ik me gefocust op de detailpagina van de games. 
+We hadden hier nog geen design voor gemaakt dus heb ik dit een beetje vanuit de losse pols in elkaar gezet. Op de detail pagina hoefte niet heel veel te worden getoond, alleen de volgende punten:
+- Image van de game 
+- de ontwikkelaar/developer
+- het genre
+- een text die de game omschrijft/ about sectie
+
+Omdat ik al de filter functie en de discoverpagina had gemaakt was dit best wel makkelijk. Dit komt natuurlijk door de eerdere kennis die ik toen had opgedaan. Ik ben hier weer aan de slag gegaan met de fetch functie in JavaScript. 
+ 
+<img width="848" alt="fetch" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/85542df9-209e-47c4-ad35-6f5e77ac3304">
+ 
+
+Ik heb alle elementen in de HTML een ID gegeven zodat ik die makkelijk kan ophalen in de javascript met de document.getElementById functie. 
+
+Vervolgens kan ik de waarde die bij elk id staat aanpassen naar een waarde die in de database/JSON staat.
+
+
