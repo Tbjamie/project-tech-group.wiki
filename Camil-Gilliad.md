@@ -49,3 +49,14 @@ Ik heb de discover pagina toegewezen gekregen en de detailpagina van de games.
 
 
 <img width="325" alt="discoverdesign" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/0a432a70-d313-46b8-8752-537544bee3f9">
+
+Ik heb deze pagina als eerste gemaakt in HTML CSS met enkel statische data. 
+We hadden op dat moment nog geen database of api waar ik die data uit moest halen.
+**Dit viel onder de competentie prototype en uitwerken**
+Toen ik daar klaar me was ben ik verder gegaan met het verdiepen in de mogelijk beschikbare API's. 
+Uiteindelijk zijn we er achter gekomen dat er niet echt een API's openbaar beschikbaar was die wij konden gebruiken in het project. 
+Na nog wat onderzoek hebben we besloten om zelf samen met Sander een API te maken in een JSON bestand.
+<img width="900" alt="json" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/85e0e9f8-1ca8-4b09-aa1a-9829dd43ef74">
+
+We hebben per game bepaald welke data we wilde hebben. We hebben er bijvoorbeeld voor gekozen om handmatig de afbeeldingen van de games in een mapje te stoppen net zoals het logo van de launcher waar de game beschikbaar is. Door dit zo te doen is het later makkelijker om de afbeeldingen bij de games te zetten. Dit kunnen we later namelijk doen door in de javascript wanneer we een Image maken de src de waarder van de afbeelding te geven. 
+
