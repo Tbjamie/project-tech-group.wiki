@@ -224,6 +224,32 @@ Ook heb ik een custom 404 & 500 error page gemaakt.
 
 ### Wat heb ik gedaan?
 
+In deze vijfde week hebben we het gehad over:
+
+* Security
+* Input validation
+* Password hasing
+* File uploads en sessions
+
+In deze week was ik vooral nog hard bezig om te zorgen dat als je eenmaal inlogt dat je dan ook werkelijk ingelogd kan blijven en dit moest blijkbaar met sessions. Na de les hierover heb ik veel research gedaan hiernaar en uiteindelijk is het mij in deze week gelukt om te zorgen dat je als je inlogt ook ingelogd blijft. De code hiervoor is hieronder te zien:
+
+``` javascript
+app.post('/login', async (req, res) => {
+    const user = await usersCollection.findOne({
+      username: req.body.username
+    })
+    if ((user) && (user.password === req.body.password)) {
+      req.session.visited = true
+      req.session.user = user
+      console.log(req.session.id)
+      console.log(req.session.user)
+      res.redirect('/')
+    } else {
+      console.log("Wrong username or password")
+    }
+  })
+```
+
 ### Welke competenties horen hierbij?
 
 ## Week 6
