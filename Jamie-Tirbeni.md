@@ -2,7 +2,7 @@
 
 ### Wat heb ik gedaan?
 
-Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en het opzetten van de GitHub. Tijdens deze eerste week heb ik meerdere oefen opdrachten gemaakt die gingen over:
+Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en het opzetten van de GitHub. Ook hebben we in deze week te horen gekregen wat de eindopdracht zou gaan zijn. Tijdens deze eerste week heb ik meerdere oefen opdrachten gemaakt die gingen over:
 
 * Variabelen (Les 1)
 * Datatypen (Les 1)
@@ -20,7 +20,7 @@ Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en
 ### Welke competenties horen hierbij?
 
 1. Oriënteren en begrijpen
-  * TEST
+  > In deze eerste week zijn we vooral bezig geweest met het begrijpen van zowel JavaScript als de eindopdracht.
 
 
 ## Week 2
