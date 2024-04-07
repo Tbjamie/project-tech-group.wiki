@@ -333,6 +333,17 @@ In week 6 hadden we de hele week om te werken met ons groepje/aan ons eigen opdr
 * Uit kunnen loggen
 * Vrienden kunnen weergeven (Afhankelijk of de users/gamebuddy page al af is)
 
+Ik begon met het aanmaken van een route voor deze pagina en ik merkte dat ik steeds beter begon te worden in de Backend code en ook in het maken van templates. Ik ben begonnen met het weergeven van de username en email en een optie om uit te loggen. Daarna was ik aan de slag gegaan met het maken van de pagina om je account te updaten. Hier liep ik tegen een stukje code op die niet wou werken, maar dit heb ik met de docent (Ivo) kunnen oplossen in week 8. In de tussentijd had ik wel al de logica en controles gecodeerd waardoor het wel al zo goed als werkte. 
+
+Toen heb ik tussendoor geholpen aan de detail pagina voor elke game. Ik heb deze omgezet in EJS en een paar kleine aanpassingen gedaan. Ook heb ik Sander geholpen met het designen van de Forum pagina. Dit hebben we samen in een Adobe XD bestand gemaakt en ziet er als volgt uit:
+
+![Screenshot 2024-04-08 at 00 50 25](https://github.com/Tbjamie/project-tech-group/assets/144114217/0676ea07-6b60-4930-939f-37c34cdc7471)
+
+Deze heb ik uiteindelijk nog een klein beetje aangepast, maar dit was wel de basis voor het design van de forum pagina's.
+Ook heb ik meegedacht aan hoe we dit forum zouden kunnen maken, maar dit was aan het einde van de week dus hier zijn we niet lang meer verder meegegaan in deze week.
+
+Ik heb ook op de homepage een aantal bugs verholpen (Eentje was bijvoorbeeld het scrollen op de homepage).
+
 ### Welke competenties horen hierbij?
 
 **1. Evalueren**
@@ -341,11 +352,15 @@ Ik heb deze week hebben we nog eens goed gekeken naar de functionaliteiten van o
 
 **2. Prototypen en uitwerken**
 
-Ik heb deze week weer veel gecodeerd en gewerkt aan de account pagina. Daarnaast heb ik de homepage omgezet naar EJS. Ook heb ik de DB in deze week een beetje aangepast, zodat ipv er alleen 1 collection 3 collections zijn (Users, Forum & Games). Dit om al onze functionaliteiten te ondersteunen.
+Ik heb deze week weer veel gecodeerd en gewerkt aan de account pagina en een paar andere pagina's waarbij ik geholpen heb. Daarnaast heb ik de homepage omgezet naar EJS. Ook heb ik de DB in deze week een beetje aangepast, zodat ipv er alleen 1 collection 3 collections zijn (Users, Forum & Games). Dit om al onze functionaliteiten te ondersteunen.
 
 **3. Samen ontwerpen**
 
 We hebben sinds week 5 veel feedback gevraagd en gegeven aan elkaar om zo ons werk te verbeteren en problemen op te lossen als deze er waren. Dit deden we eigenlijk hiervoor ook al een beetje, maar sinds week 5 een stuk meer, omdat we nu allemaal veel zaten te werken aan de eindopdracht.
+
+**4. Verbeelden en conceptualiseren**
+
+Ik heb een design gemaakt voor de forum pagina's en dit draagt bij aan het verbeelden en conceptualiseren. Daarnaast had ik ook het concept van het forum uitgewerkt.
 
 ## Week 7
 
@@ -361,13 +376,13 @@ We hebben sinds week 5 veel feedback gevraagd en gegeven aan elkaar om zo ons we
 
 ## Wat als ik een extra week had?
 
-Door de onvoorziene omstandigheden van de laatste week was ik er helaas niet meer aan toe gekomen om te werken aan Password hashing en security. Ook zou ik graag het uploaden van afbeeldingen willen implementeren in zowel de account pagina (profielfoto) als in de forum pagina. Daarnaast zou ik ook graag custom profiles willen maken. Dat iemand is zijn profiel bijvoorbeeld een custom kleur kan kiezen ipv de standaard kleur die we nu voor iedereen hebben.
+Door de onvoorziene omstandigheden van de laatste week was ik er helaas niet meer aan toe gekomen om te werken aan Password hashing en security. Ook zou ik graag het uploaden van afbeeldingen willen implementeren in zowel de account pagina (profielfoto) als in de forum pagina. Daarnaast zou ik ook graag custom profiles willen maken. Dat iemand is zijn profiel bijvoorbeeld een custom kleur kan kiezen ipv de standaard kleur die we nu voor iedereen hebben. Ten slotte zou ik ook graag nog error messages willen weergeven voor een verbeterde UX...
 
 Ik baal er best wel van dat ik hier niet aan toe ben gekomen aangezien ik mijn pagina's op tijd af had. Ik keek er erg naar uit om dit allemaal te implementeren voor een betere en leukere website, maar helaas is dit niet gelukt om toe te voegen.
 
 Ten slotte zou ik proberen om bij het inloggen de user._id mee te geven ipv het user object, waardoor de data accuraat weergegeven wordt en je niet hoeft in en uit te loggen voordat een aanpassing zichtbaar is. Hier kwam ik pas op vrijdag in de laatste week achter dus vandaar dat ik niet het risico heb gelopen om dit nog aan te passen.
 
 
-## Bedankt voor het lezen van mijn Wiki!
+### Bedankt voor het lezen van mijn Wiki!
 
 
