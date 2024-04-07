@@ -1,3 +1,19 @@
+# Opwarmen 
+Dit waren de opdrachten die ik heb gemaakt om het geheugen weer even op te frissen:
+Variabelen (Les 1)
+Datatypen (Les 1)
+Logica (Les 1)
+Arrays (Les 1)
+Functies (Les 3)
+Objecten (Les 3)
+Loops (Les 3)
+Import/Export (Les 3)
+JSON-notatie & -bestanden (Les 4)
+Fetch Web API & lokaal JSON bestand (Les 4)
+Promise afhandelen met .then() (Les 4)
+Fetch in Async functie met await (Les 4)
+
+
 # week 1 
 ## Wat heb ik gedaan?
 Week 1 was een weer waarin ik veel heb georiënteerd. We begonnen de week met wat opdrachten om het geheugen even op te frissen.
