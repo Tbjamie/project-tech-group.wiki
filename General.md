@@ -45,7 +45,7 @@ Op basis van deze criteria ontvang je aanbevelingen voor restaurants die passen 
 
 
 
-1e Low-FI schermen uitgewerkt in XD
+## 1e Low-FI schermen uitgewerkt in XD
 ![wireframeLowfi](https://github.com/Tbjamie/project-tech-group/assets/150698950/55de3d8e-f657-4d2f-a355-b62b1583236d)
 
 
