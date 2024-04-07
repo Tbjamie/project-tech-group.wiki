@@ -41,6 +41,9 @@ Op basis van deze criteria ontvang je aanbevelingen voor restaurants die passen 
 
 ## Idee uitwerking in een sitemap:
 
+Hier kan je onze gehele site zien hoe alles in elkaar zit en hoe de pagina's onderverdeeld zijn. Ook hadden we hier al een inzicht welke features er allemaal gemaakt/gebouwd kunnen worden.
+
+
 <img width="350" alt="Scherm­afbeelding 2024-04-07 om 18 12 52" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/c935fef9-b004-4e08-91fe-56709c7e34cf">
 
 
