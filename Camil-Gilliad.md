@@ -156,3 +156,7 @@ Naast het maken van de detail pagina heb ik ook nog wat kleine tweaks gemaakt bi
 
 
 # Week 8
+In week 8 was het thema vooral optimaliseren en schoonmaken. Deze week heb ik vooral de code van verschillende css bestanden in 1 css bestand gestopt. Dit heb ik gedaan op een hele simpele manier door de main van iedere pagina een id te geven en die vervolgens aan te spreken in het css bestand. Door van iedere pagina eerst de main id te benoemen zijn er bijna geen conflicten tijdens het samenvoegen van de css-code. 
+
+<img width="676" alt="idmain" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/2c52d0a8-3d5c-4a2d-81c2-3077a64c5cda">
+
