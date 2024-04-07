@@ -40,7 +40,9 @@ Op basis van deze criteria ontvang je aanbevelingen voor restaurants die passen 
 
 
 Idee uitwerking in een sitemap:
-![Idee](https://github.com/Tbjamie/project-tech-group/assets/150698950/11a5a7e9-67ce-4dc4-8956-edaf871d80c3)
+<img width="150" alt="Scherm­afbeelding 2024-04-07 om 18 12 52" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/c935fef9-b004-4e08-91fe-56709c7e34cf">
+
+
 
 1e Low-FI schermen uitgewerkt in XD
 ![wireframeLowfi](https://github.com/Tbjamie/project-tech-group/assets/150698950/55de3d8e-f657-4d2f-a355-b62b1583236d)
