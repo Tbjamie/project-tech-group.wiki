@@ -188,6 +188,7 @@ Denk bij de terminal aan:
 Ook hebben we deze week weer tijd gehad voor het werken met onze groepje en hierin hebben we besproken wanneer we bepaalde onderdelen klaar wouden hebben. Ook hebben we besproken hoe we het gaan aanpakken met het werk van de Frontenders omzetten naar de Backend. Ik heb hiervan een groot deel op mij genomen en heb bijna alle HTML bestanden vanaf deze week tot aan het einde van het project omgezet naar EJS bestanden.
 
 Ook heb ik het hele project veel geholpen bij de Frontenders en andere Backender met hun features en components.
+Daarnaast heb ik ook de DataBase in MongoDB opgezet. Ik heb in deze DB een collection gemaakt om zo de users op te kunnen slaan. Daarnaast heb ik de DB gekoppeld aan ons project (gegevens staan in een .env file). Ook heb ik Sander toegevoegd aan deze collection, zodat hij hier ook mee aan de slag zou kunnen gaan.
 
 ### Feedback sessie:
 
@@ -324,11 +325,27 @@ We hebben sinds deze week ook veel feedback gevraagd en gegeven aan elkaar om zo
 
 ### Wat heb ik gedaan?
 
+In week 6 hadden we de hele week om te werken met ons groepje/aan ons eigen opdracht. In deze week ben ik aan de slag gegaan met de account pagina. De features die ik hierin wou verwerken waren:
+
+* Status maken/updaten
+* Profiel bewerken
+* Profiel gegevens weergeven
+* Uit kunnen loggen
+* Vrienden kunnen weergeven (Afhankelijk of de users/gamebuddy page al af is)
+
 ### Welke competenties horen hierbij?
 
 **1. Evalueren**
 
 Ik heb deze week hebben we nog eens goed gekeken naar de functionaliteiten van onze website en toen hebben we met zijn allen de conclusie getrokken dat het vinden van een Gamebuddy (De hoofdfunctie) te verstopt zat. Deze zat namelijk eerst als een optie op de community pagina, maar we hebben besloten om de Gamebuddy pagina direct in de navigatie te zetten, zodat deze makkelijk te vinden en te bereiken is.
+
+**2. Prototypen en uitwerken**
+
+Ik heb deze week weer veel gecodeerd en gewerkt aan de account pagina. Daarnaast heb ik de homepage omgezet naar EJS. Ook heb ik de DB in deze week een beetje aangepast, zodat ipv er alleen 1 collection 3 collections zijn (Users, Forum & Games). Dit om al onze functionaliteiten te ondersteunen.
+
+**3. Samen ontwerpen**
+
+We hebben sinds week 5 veel feedback gevraagd en gegeven aan elkaar om zo ons werk te verbeteren en problemen op te lossen als deze er waren. Dit deden we eigenlijk hiervoor ook al een beetje, maar sinds week 5 een stuk meer, omdat we nu allemaal veel zaten te werken aan de eindopdracht.
 
 ## Week 7
 
@@ -342,9 +359,15 @@ Ik heb deze week hebben we nog eens goed gekeken naar de functionaliteiten van o
 
 ### Welke competenties horen hierbij?
 
+## Wat als ik een extra week had?
+
+Door de onvoorziene omstandigheden van de laatste week was ik er helaas niet meer aan toe gekomen om te werken aan Password hashing en security. Ook zou ik graag het uploaden van afbeeldingen willen implementeren in zowel de account pagina (profielfoto) als in de forum pagina. Daarnaast zou ik ook graag custom profiles willen maken. Dat iemand is zijn profiel bijvoorbeeld een custom kleur kan kiezen ipv de standaard kleur die we nu voor iedereen hebben.
+
+Ik baal er best wel van dat ik hier niet aan toe ben gekomen aangezien ik mijn pagina's op tijd af had. Ik keek er erg naar uit om dit allemaal te implementeren voor een betere en leukere website, maar helaas is dit niet gelukt om toe te voegen.
+
+Ten slotte zou ik proberen om bij het inloggen de user._id mee te geven ipv het user object, waardoor de data accuraat weergegeven wordt en je niet hoeft in en uit te loggen voordat een aanpassing zichtbaar is. Hier kwam ik pas op vrijdag in de laatste week achter dus vandaar dat ik niet het risico heb gelopen om dit nog aan te passen.
 
 
-## FEEDBACK SESSIE WEEK 3:
-
+## Bedankt voor het lezen van mijn Wiki!
 
 
