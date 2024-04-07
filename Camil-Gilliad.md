@@ -65,10 +65,10 @@ vervolgens heb ik ervoor gezorgd dat de data die in de JSON staan wordt getoond 
 <img width="495" alt="arcitle" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/35bd6031-42bd-4bed-bd79-98e905c3d420">
 
 Ik heb hier een Foreach aangemaakt in de fetch functie. Dus dat betekend dat hij voor elk object in de JSON de volgende elementen aanmaakt. 
-- <a> hier kan ik de gebruiker doorverwijzen naar een andere pagina wanneer er op wordt geklikt
-- <article> 
-- <h3> voor de titel van de game
-- <img>(waarvan hij vervolgens het pad van de src aanpast) 
+- a hier kan ik de gebruiker doorverwijzen naar een andere pagina wanneer er op wordt geklikt
+- article
+- h3 voor de titel van de game
+- img (waarvan hij vervolgens het pad van de src aanpast) 
  Dit was het resultaat hiervan.
 
 <img width="356" alt="discover" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/d0091624-7e3e-4c58-9c1e-faf0e662ce53">
@@ -84,6 +84,17 @@ De filterfuncie moet voldoen aan de volgende voorwaarden.
 ## Het bouwen van de filterfunctie
 Dit is de week dat ik ben begonnen met het maken van de filterfunctie, ik ben me als eerste gaan focussen op het filteren op 1 genre zodat ik dat later kan aanpassen dat het mogelijk is om meerder filters tegelijkertijd te activeren. 
 
+ik ben de games gaan filteren op genre om dit voor elkaar te krijgen moest ik alle genres in een array zetten en die vervolgens loggen zodat ik kon zien welke genres er allemaal waren. Hier stuitte ik op het volgende probleem: De genre van alle games werden gelogd maar ook dubbel waardoor er veelste veel genres te zien waren.
+Hier moest ik een work around voor maken en dit heb ik uiteindelijk zo gedaan:
+
+<img width="716" alt="genrefix" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/b6b331f0-12f8-4ca5-9648-d1619592f351">
 
 
+Vervolgens heb ik ervoor gezorgd dat er voor ieder genre een button wordt gemaakt in het filtermenu. 
+Daarna was het de opdracht om de buttons klikbaar te maken. Dit heb ik zo gedaan: 
 
+
+<img width="975" alt="buttonstech" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/c2ace536-8980-4a39-b557-96a00fdfa971">
+
+
+Wat ik vervolgens doe is dat ik de via de genre buttons de games met het geselecteerde genre laat op display:block zet en de games die hij moet verbergen op display:none. 
