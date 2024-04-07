@@ -145,13 +145,80 @@ In deze derde week ben ik vooral bezig gegaan met de verdieping van Backend waar
 
 **2. Verbeelden en conceptualiseren**
 
-Ook hebben we in deze week te maken gehad met verbeelden en conceptualiseren aangezien we bezig zijn geweest met het bedenk van een concept voor ons eindopdracht en met ontwerpen van ons eerste design voor de app.
+Ook hebben we in deze week te maken gehad met verbeelden en conceptualiseren aangezien we bezig zijn geweest met het bedenken van een concept voor ons eindopdracht en met ontwerpen van ons eerste design voor de app.
+
+**2. Samen ontwerpen**
+
+Ook hebben we in deze week te maken gehad met samen ontwerpen aangezien we bezig zijn geweest met het maken van ons eerste design voor de web app.
 
 ## Week 4
 
 ### Wat heb ik gedaan?
 
+In week 4 ben ik aan de slag gegaan met de verdieping van formulieren verwerken met Node.js en DB. We hebben als team ook een onderverdeling gemaakt en ik moest onder andere de account pagina gaan maken en het inlog systeem. Hierin moesten features komen zoals:
+
+* Account aanmaken
+* Inloggen/Uitloggen
+* Status toevoegen/bewerken
+* Profiel bewerken
+* Zien sinds wanneer iemand lid is van de web-app
+
+Ook heb ik deze week (Zou ook week 3 kunnen zijn) alle file's in de GitHub, code editor & terminal aangemaakt.
+Denk bij GitHub aan:
+
+* LICENSE
+* Wiki
+* Readme
+* .gitignore
+
+Denk bij code editor aan:
+
+* Mappen zoals static/view
+* Alle mappen in de static (CSS/JS/JSON)
+* Een aantal ejs bestand in de view
+* Server.js
+* .env file
+
+Denk bij de terminal aan:
+
+* NPM init (Opzetten van Node.js project)
+* Alle dependencies installeren
+* Developer tools (zoals nodemon) installeren
+
+Ook hebben we deze week weer tijd gehad voor het werken met onze groepje en hierin hebben we besproken wanneer we bepaalde onderdelen klaar wouden hebben. Ook hebben we besproken hoe we het gaan aanpakken met het werk van de Frontenders omzetten naar de Backend. Ik heb hiervan een groot deel op mij genomen en heb bijna alle HTML bestanden vanaf deze week tot aan het einde van het project omgezet naar EJS bestanden.
+
+Ook heb ik het hele project veel geholpen bij de Frontenders en andere Backender met hun features en components.
+
+### Feedback sessie:
+
+#### Dingen gedaan:
+
+* Home pagina aangemaakt
+* Inloggen
+* Custom 404 & 500 pagina aangemaakt
+
+
+#### Over team:
+
+* Samenwerking gaat nog steeds goed
+* Taken worden goed verdeeld
+* Iedereen vraagt goed om hulp als dat nodig is
+
+
 ### Welke competenties horen hierbij?
+
+**1. Oriënteren en begrijpen**
+
+In deze 4de week ben ik onderzoek gaan doen naar hoe je nou een inlog functie kan maken en ook vooral naar hoe je ingelogd kan blijven en hoe je dan weer kan uitloggen. Hiervoor moest ik veel onderzoek doen en dus ook het begrijpen ervan.
+
+**2. Verbeelden en conceptualiseren**
+
+Ik heb een design gemaakt voor de inlog/account aanmaken pagina dus dit draagt bij aan het verbeelden en conceptualiseren.
+
+**3. Prototypen en uitwerken**
+
+Ik heb deze week veel gecodeerd en gewerkt aan de login pagina en dit draagt dus bij aan de competentie prototypen en uitwerken.
+Ook heb ik een custom 404 & 500 error page gemaakt.
 
 ## Week 5
 
@@ -177,33 +244,6 @@ Ook hebben we in deze week te maken gehad met verbeelden en conceptualiseren aan
 
 ### Welke competenties horen hierbij?
 
-
-
-
-## FEEDBACK SESSIE WEEK 2:
-
-### DINGEN GEDAAN:
-
-* Home pagina aangemaakt
-* Inloggen
-* Custom 404 & 500 pagina aangemaakt
-
-
-### OVER TEAM:
-
-* Samenwerking gaat nog steeds goed
-* Taken worden goed verdeeld
-* Iedereen vraagt goed om hulp als dat nodig is
-
-
-### VRAGEN:
-
-* (TBD)
-
-
-### NA FEEDBACK SESSIE:
-
-* (TBD)
 
 
 ## FEEDBACK SESSIE WEEK 3:
