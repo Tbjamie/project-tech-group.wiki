@@ -44,4 +44,5 @@ In week 7 wilde ik dat de posts goed te zien waren in een rij.
 Ik begon met het stylen van hoe de individuele posts eruit zouden zien. Ik heb dit gedaan door in de code een nep post te maken met tekst. Zodra de styling er goed uitzag, ben ik begonnen om de tekst uit de database te halen. Daar waren een paar problemen. Het lukte me niet om de data direct uit de database op de pagina te zetten.
 Daarom heb ik geprobeerd om de data uit de database eerst in een JSON-bestand te krijgen. Toen dat niet werkte, wilde ik het aan Jamie vragen, maar hij was ziek en niet op school. Omdat ik niet stil wilde zitten en niets doen, besloot ik om de volgende stap alvast werkend te krijgen door in JS een stukje te schrijven dat items aanmaakt voor elk onderdeel van een post.
 
-Nadat dat werkte, ben ik ziek geworden en heb ik bijna niets meer kunnen toevoegen. Ik had alles wat ik had naar Jamie gestuurd zodat hij het kon toevoegen aan de website zodat ik tenminste iets heb kunnen toevoegen.
+### ZIEK
+Nadat dat werkte, ben ik ziek geworden en heb ik bijna niets meer kunnen toevoegen. Ik had een zware keelontsteking waardoor ik niets kon eten en niet kon praten. Nadat ik medicatie kreeg, kon ik niet meer goed nadenken en me focussen op mijn werk. Ik had alles wat ik had naar Jamie gestuurd zodat hij het kon toevoegen aan de website, zodat ik tenminste iets kon bijdragen.
