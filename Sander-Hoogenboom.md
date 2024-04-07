@@ -34,8 +34,9 @@ Even overleggen met de docent over hoe haalbaar een forum is.
 Na een goed concept van vorige week ben ik nu met code aan de slag gegaan. Ik heb na wat moeite en veel proberen een werkende connectie gemaakt met MongoDB zodat ik een formulier kan invullen op de website en die netjes in de database kan zetten.
 
 Er was hier wel een klein probleem dat eigenlijk niets meer werkte, maar dat was snel opgelost door mijn script op de juiste plek te zetten.
-<img width="150" alt="Zonder defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/0542c3b3-de91-4f97-9ea0-c0792ef1eca8">
-<img width="150" alt="Met defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/5e1dd9d9-1557-428f-950f-8708869573d8">
+
+<img width="300" alt="Zonder defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/0542c3b3-de91-4f97-9ea0-c0792ef1eca8">
+<img width="300" alt="Met defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/5e1dd9d9-1557-428f-950f-8708869573d8">
 
 Nadat alles werkte, wilde ik het er beter uit laten zien dus ben ik aan de slag gegaan met de CSS om mijn pagina's in dezelfde stijl te zetten als de rest van de app.
 
