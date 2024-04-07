@@ -99,6 +99,10 @@ Ook hebben we het deze week gehad over:
 * Login met JSON
 * Formulieren verwerken met Node.js en DB
 
+We hebben als team ook nog een eerste design gemaakt voor de website en deze zag er als volgt uit:
+
+![image](https://github.com/Tbjamie/project-tech-group/assets/144114217/5540f7a9-83e4-496a-ba44-f8fb1a245fc2)
+
 Daarnaast hadden we deze week tijd om als groepje aan de opdracht te werken en hadden we de eerste feedback sessie.
 Deze ging als volgt:
 
@@ -134,6 +138,14 @@ Ik ben na de feedback sessie meteen aan de slag gegaan met mijn vragen die beant
 
 
 ### Welke competenties horen hierbij?
+
+**1. Oriënteren en begrijpen**
+
+In deze derde week ben ik vooral bezig gegaan met de verdieping van Backend waar ik veel nieuwe dingen moest leren en daarbij hebben moest wij ook het oriënteren en begrijpen gebruiken voor het nadenken en research doen over onze eindopdracht. We hebben zo bijvoorbeeld research gedaan naar onze doelgroep.
+
+**2. Verbeelden en conceptualiseren**
+
+Ook hebben we in deze week te maken gehad met verbeelden en conceptualiseren aangezien we bezig zijn geweest met het bedenk van een concept voor ons eindopdracht en met ontwerpen van ons eerste design voor de app.
 
 ## Week 4
 
