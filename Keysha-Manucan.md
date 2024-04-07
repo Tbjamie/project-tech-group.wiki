@@ -133,6 +133,7 @@ const pricedGames = games.filter((game) => game.price !== 0);
 
 De rest van de week heb ik geholpen bij het aanpassen van kleine fouten op verschillende pagina's. 
 
-Competentie D. Evalueren
+**Competentie D. Evalueren**
+
 Ín deze week hadden we vooral de laatste puntjes op de i gezet en voelde het heel fijn dat de meeste functies werkten. Ook voelde het oplossen van problemen en coderen van idee veel makkelijker dan de eerste weken van het project. Iedereen wist precies waar die aan moest werken en we hielpen elkaar ook als een ander iets sneller klaar was met zijn onderdeel.  
 
