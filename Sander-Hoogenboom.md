@@ -20,7 +20,7 @@ Ik heb nu een goed begrip van hoe je een JSON-bestand opzet en hoe het formaat h
 # WEEK 5
 Ik begon week 5 met onderzoek naar forums en hoe ze in elkaar zitten. Eerst heb ik gekeken naar een paar forums zoals Reddit & Stack Overflow. Later heb ik gekeken naar hoe iemand anders een forum heeft opgezet. Na overleg met mijn team en de docent hebben we besloten om wel een forum te maken, maar het stapsgewijs te doen en liever minder functionaliteit te hebben die wel werkt dan veel functies die niet werken.
 
-Ik ben aan de slag gegaan met alles wat we zouden willen zoals posts maken, post zoeken, meer detail op de posts en misschien ook comments kunnen plaatsen op posts. Daarna heb ik een concept gemaakt in Adobe XD. Hierbij heb ik Keysha om hulp gevraagd om mij te helpen om dezelfde stijl aan te houden en te helpen bij de kleinere details. Ook heeft Keysha als front-ender feedback en input kunnen geven op mijn keuzes.
+Ik ben aan de slag gegaan met alles wat we zouden willen zoals posts maken, post zoeken, meer detail op de posts en misschien ook comments kunnen plaatsen op posts. Daarna heb ik een concept gemaakt in Adobe XD. Hierbij heb ik Keysha om hulp gevraagd om mij te helpen om dezelfde stijl aan te houden en te helpen bij de kleinere details. Ook heeft Keysha als front-ender feedback en input kunnen geven op mijn keuzes. Waarna ik sommige keuzes heb aangepast of verbeterd.
 
 ![image](https://github.com/Tbjamie/project-tech-group/assets/120382015/65a825a6-875a-4008-8217-d61364a9de2b)
 
