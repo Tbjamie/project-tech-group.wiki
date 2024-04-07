@@ -46,3 +46,6 @@ Daarom heb ik geprobeerd om de data uit de database eerst in een JSON-bestand te
 
 ### ZIEK
 Nadat dat werkte, ben ik ziek geworden en heb ik bijna niets meer kunnen toevoegen. Ik had een zware keelontsteking waardoor ik niets kon eten en niet kon praten. Nadat ik medicatie kreeg, kon ik niet meer goed nadenken en me focussen op mijn werk. Ik had alles wat ik had naar Jamie gestuurd zodat hij het kon toevoegen aan de website, zodat ik tenminste iets kon bijdragen.
+
+# WEEK 8
+In week 8 ben ik bezig geweest met uitzieken en mijn wiki op orde te krijgen.
