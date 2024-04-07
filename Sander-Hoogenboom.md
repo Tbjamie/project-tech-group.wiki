@@ -11,6 +11,8 @@ Hoe kun je een nav bar pagina linken met een HTML-bestand?
 # WEEK 4
 In week 4 ben ik eerst gaan zoeken naar game libraries, maar ik kon niet veel vinden, en als ik ze vond, waren ze gehasht of niet volledig. Dus hebben we besloten om er zelf een te maken in een JSON-bestand. Ik heb eerst even opgeschreven welke data we willen hebben, daarna ben ik met Camil bezig geweest om een formaat te maken voor een paar games. Nadat we het formaat hadden, hebben we aan ChatGPT gevraagd om het formaat in te vullen voor 50 games. Toen we eenmaal een goede start hadden, hebben we een paar dingen aangepast (zoals meerdere genres in arrays zetten en leeftijden aanpassen). Daarna heb ik voor alle games foto's gevonden en het juiste pad in de JSON gezet.
 
+![image](https://github.com/Tbjamie/project-tech-group/assets/120382015/a5bf5aed-c1ec-4cc6-9312-35b3063245a8)
+
 ### SAMENWERKING
 De samenwerking gaat nog steeds erg goed, als iemand hulp nodig heeft, geven wij allemaal input zodat Jamie niet constant hoeft te helpen.
 
