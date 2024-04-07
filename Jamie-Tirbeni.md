@@ -19,15 +19,35 @@ Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en
 
 ### Welke competenties horen hierbij?
 
-1. Oriënteren en begrijpen
-  > In deze eerste week zijn we vooral bezig geweest met het begrijpen van zowel JavaScript als de eindopdracht.
+**1. Oriënteren en begrijpen**
+In deze eerste week zijn we vooral bezig geweest met het begrijpen van zowel JavaScript als de eindopdracht.
 
 
 ## Week 2
 
 ### Wat heb ik gedaan?
 
+In de tweede week gingen we aan de slag met de basis van Backend! Hierin hebben we onderdelen behandeld zoals:
+
+* Http request & response
+* Command line
+* NodeJS & NPM
+* Node modules
+* Data API
+
+Dit was de eerste keer dat ik kennis maakt met de command line, maar doormiddel van de gemaakte oefeningen tijdens de les begon ik er al snel aan te wennen om deze te gebruiken.
+
+Ook zijn we deze week aan de slag gegaan met de basis van de Frontend die we dit blok kunnen gaan verwachten. Tijdens de les hebben we onderdelen behandeld zoals:
+
+* API basics
+* Empty & loading state
+
+Deze week stond vooral in het teken van de keuze maken tussen Frontend of Backend. Uiteindelijk hebben wij deze keuze aan het begin van de 3de week moeten maken ipv aan het einde van de 2de week.
+
 ### Welke competenties horen hierbij?
+
+**1. Oriënteren en begrijpen**
+In deze tweede week zijn we vooral bezig geweest met het leren van de basis van de Backend en van de Frontend om zo een gevoel te krijgen van wat we kunnen verwachten van beide opties tijdens dit blok en om zo alvast een keuze te vormen voor de verdieping.
 
 ## Week 3
 
