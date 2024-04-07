@@ -127,3 +127,16 @@ Ik heb alle elementen in de HTML een ID gegeven zodat ik die makkelijk kan ophal
 Vervolgens kan ik de waarde die bij elk id staat aanpassen naar een waarde die in de database/JSON staat.
 
 
+<img width="375" alt="detailpage" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/a20459a0-715c-44fa-b870-4d650c70df25">
+
+Met wat css styling is dit het eindresultaat geworden. 
+
+Naast het maken van de detail pagina heb ik ook nog wat kleine tweaks gemaakt bij andere elementen in het project zoals bijvoorbeeld een active class toevoegen en verwijderen op het icoontje in de navigatiebalk. 
+
+<img width="369" alt="nav" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/1523150b-c30b-48d2-9b4e-2ce65cc0712e">
+
+
+<img width="691" alt="navjs" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/b989e3fd-ddbb-48fb-85e5-c10b8d21d1f1">
+
+
+# Week 8
