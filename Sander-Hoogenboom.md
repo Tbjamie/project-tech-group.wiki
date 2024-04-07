@@ -21,6 +21,7 @@ Ik heb nu een goed begrip van hoe je een JSON-bestand opzet en hoe het formaat h
 Ik begon week 5 met onderzoek naar forums en hoe ze in elkaar zitten. Eerst heb ik gekeken naar een paar forums zoals Reddit & Stack Overflow. Later heb ik gekeken naar hoe iemand anders een forum heeft opgezet. Na overleg met mijn team en de docent hebben we besloten om wel een forum te maken, maar het stapsgewijs te doen en liever minder functionaliteit te hebben die wel werkt dan veel functies die niet werken.
 
 Ik ben aan de slag gegaan met alles wat we zouden willen hebben op het forum en heb een concept gemaakt in Adobe XD. Hierbij heb ik Keysha om hulp gevraagd om mij tehelpen om dezelfde stijl aan te houden en te helpen bij de kleinere details.
+![image](https://github.com/Tbjamie/project-tech-group/assets/120382015/56bb7171-15ce-4319-9b92-52863cc10abc)
 
 ### LEERDOELEN
 Kan ik een forum bouwen waar je data invoert en die op andere pagina's kunt bekijken.
