@@ -22,6 +22,9 @@ Ik begon week 5 met onderzoek doen naar forums en hoe dat in elkaar zit. Eerst k
 
 Ik ben aan de slag gegaan met alles dat we zouden willen hebben op het forum en heb een concept gemaakt in adobe XD.
 
+### LEERDOELEN
+Kan ik een forum bouwen waar je data invoerd en die op andere paginas kan bekijken.
+
 ### VRAGEN
 Even met docent overleggen over hoe haalbaar een forum is.
 
@@ -31,3 +34,6 @@ Na een goed concept te hebben van vorige week ben ik nu met code aan de slag geg
 Er was hier wel een klein probleem dat eigenlijk niks meer werkte maar dat was snel opgelost door mijn script op de juiste plek te zetten.
 
 nadat alles werkte wilde ik het er beter uitlaten zien dus ben ik aan de slag gegaan met de css om mijn paginas in de zelfde stijl te zetten als de rest van de app.
+
+### LEERDOELEN
+Kan ik de data vanuit de database op de pagina weergeven.
