@@ -38,7 +38,8 @@ Er was hier wel een klein probleem dat eigenlijk niets meer werkte, maar dat was
 <img width="425" alt="Zonder defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/0542c3b3-de91-4f97-9ea0-c0792ef1eca8">
 <img width="425" alt="Met defer" src="https://github.com/Tbjamie/project-tech-group/assets/120382015/5e1dd9d9-1557-428f-950f-8708869573d8">
 
-(Het enige wat hier niet klopte was "defer", best leuk dat ik beide docenten om hulp heb gevraagd.
+(Het enige wat hier niet klopte was "defer", best leuk dat ik beide docenten om hulp heb gevraagd.)
+
 
 Nadat alles werkte, wilde ik het er beter uit laten zien dus ben ik aan de slag gegaan met de CSS om mijn pagina's in dezelfde stijl te zetten als de rest van de app.
 
