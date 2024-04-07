@@ -20,6 +20,7 @@ Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en
 ### Welke competenties horen hierbij?
 
 **1. Oriënteren en begrijpen**
+
 In deze eerste week zijn we vooral bezig geweest met het begrijpen van zowel JavaScript als de eindopdracht.
 
 
@@ -47,6 +48,7 @@ Deze week stond vooral in het teken van de keuze maken tussen Frontend of Backen
 ### Welke competenties horen hierbij?
 
 **1. Oriënteren en begrijpen**
+
 In deze tweede week zijn we vooral bezig geweest met het leren van de basis van de Backend en van de Frontend om zo een gevoel te krijgen van wat we kunnen verwachten van beide opties tijdens dit blok en om zo alvast een keuze te vormen voor de verdieping.
 
 ## Week 3
