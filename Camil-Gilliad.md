@@ -42,3 +42,5 @@ GameSphere zal ook een Forum functie hebben waar de gebruiker vragen, ideeën en
  
 <img width="1194" alt="designsGameShpere" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/bfea8bda-738f-40f3-8b59-bba0328542e6">
 
+# Week 5
+Tijdens week 5 hebben we een teamverdeling gemaakt
