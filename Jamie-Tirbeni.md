@@ -1,3 +1,70 @@
+## Week 1
+
+### Wat heb ik gedaan?
+
+Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en het opzetten van de GitHub. Tijdens deze eerste week heb ik meerdere oefen opdrachten gemaakt die gingen over:
+
+* Variabelen (Les 1)
+* Datatypen (Les 1)
+* Logica (Les 1)
+* Arrays (Les 1)
+* Functies (Les 3)
+* Objecten (Les 3)
+* Loops (Les 3)
+* Import/Export (Les 3)
+* JSON-notatie & -bestanden (Les 4)
+* Fetch Web API & lokaal JSON bestand (Les 4)
+* Promise afhandelen met .then() (Les 4)
+* Fetch in Async functie met await (Les 4)
+
+### Welke competenties horen hierbij?
+
+1. Oriënteren en begrijpen
+> TEST
+
+
+## Week 2
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
+## Week 3
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
+## Week 4
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
+## Week 5
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
+## Week 6
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
+## Week 7
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
+## Week 8
+
+### Wat heb ik gedaan?
+
+### Welke competenties horen hierbij?
+
 ## FEEDBACK SESSIE WEEK 1:
 
 ### DINGEN GEDAAN:
