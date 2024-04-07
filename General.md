@@ -48,7 +48,8 @@ Op basis van deze criteria ontvang je aanbevelingen voor restaurants die passen 
 ## 1e Low-FI schermen uitgewerkt in XD
 
 Nu we een concept hadden konden we dat visualiseren. En dit hebben we gedaan d.m.v. in XD alvast een paar schermen te schetsen en dit was het 1e versie 
-<img width="430" alt="Scherm­afbeelding 2024-04-07 om 18 16 25" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/936dbff4-c307-41be-b8ea-c753ea6a23c6">
+
+<img width="630" alt="Scherm­afbeelding 2024-04-07 om 18 16 25" src="https://github.com/Tbjamie/project-tech-group/assets/150698950/936dbff4-c307-41be-b8ea-c753ea6a23c6">
 
 
 
