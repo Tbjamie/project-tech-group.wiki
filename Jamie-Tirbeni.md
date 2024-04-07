@@ -20,7 +20,7 @@ Week 1 stond vooral in het thema van het opfrissen van onze JavaScript kennis en
 ### Welke competenties horen hierbij?
 
 1. Oriënteren en begrijpen
-> TEST
+  * TEST
 
 
 ## Week 2
