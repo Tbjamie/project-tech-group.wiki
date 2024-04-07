@@ -46,4 +46,6 @@ GameSphere zal ook een Forum functie hebben waar de gebruiker vragen, ideeën en
 Tijdens week 5 hebben.
 we een teamverdeling gemaakt voor wie welke pagina's van de website/app maakt. 
 Ik heb de discover pagina toegewezen gekregen en de detailpagina van de games.
+
+
 <img width="325" alt="discoverdesign" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/0a432a70-d313-46b8-8752-537544bee3f9">
