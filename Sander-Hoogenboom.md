@@ -37,3 +37,8 @@ nadat alles werkte wilde ik het er beter uitlaten zien dus ben ik aan de slag ge
 
 ### LEERDOELEN
 Kan ik de data vanuit de database op de pagina weergeven.
+
+# WEEK 7
+In week 7 wilde ik dat je de posts goed te zien kreeg in een rij.
+
+Ik begon met de styling maken van hoe de individuele posts eruit zouden zien. Ik heb diot gedaan door in de code een nep post te maken met tekst. Zodra de styling er goed uitzag ben ik begonnen om de tekst uit de database te halen, daar waren een paar problemen. Het lukte me niet om de data direct uit de database op de pagina te zetten. Daarom heb ik geprobeert om de data uit de database eerst in een json bestand te krijgen. Toen dat niet werkte wilde ik het aan Jamie vragen maar hij was  ziek en niet opschool. Omdat ik niet stil wilde zitten en niks doen besloot ik om de volgende stap alvast werkend te krijgen door in JS een stukje te schrijven dat items aanmaakt voor elk onderdeel van een post. Na dat werkte ben ik ziek geworden en heb ik bijna niks meer kunnen toevoegen. Ik had alles dat ik had naar Jamie gestuurd zodat hij het kan toevoegen aan de website zodat ik tenminste iets heb kunnen toevoegen.
