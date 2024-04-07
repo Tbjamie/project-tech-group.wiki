@@ -303,6 +303,8 @@ Ten slotte is de code om uit te loggen alsvolgt:
 ```
 Dit is de code waar ik in week 4 & 5 mee bezig ben geweest! Ook had ik in deze week geholpen met de discover page alvast om te zetten naar EJS. Daarnaast heb ik geholpen aan het maken van de discover page (Fetch, ForEach, Data omzetten naar content op de pagina)
 
+Ook heb ik in mijn eentje gedurende het hele project de server.js onderhouden. Dus alle routes gemaakt. GET & POST requests afgehandeld etc. (Vanaf week 3 t/m einde van het project)
+
 ### Welke competenties horen hierbij?
 
 **1. Oriënteren en begrijpen**
