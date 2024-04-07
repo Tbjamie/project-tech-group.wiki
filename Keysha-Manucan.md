@@ -10,6 +10,8 @@ Daarna moesten we de Read.me dat op GitHub stond downloaden met de databases en 
 
 Aan het einde van week 2 moesten we beslissen of we ons wilden specialiseren in frontend of backend. Ik koos voor frontend. Als groep brainstormden we over mogelijke conceptideeën. Uiteindelijk kozen we voor een gameconcept, omdat elk teamlid hierin geïnteresseerd was. De volgende dag kregen de backenders verdiepende kennis over backend, terwijl wij als frontenders alvast wireframes maakten. We wilden allemaal een vergelijkbaar thema: iets donkers met kleuren als rood, paars of blauw.
 
+<img width="1194" alt="designsGameShpere" src="https://github.com/Tbjamie/project-tech-group/assets/74916509/bfea8bda-738f-40f3-8b59-bba0328542e6">
+
 # **- Week 3** 
 
 Tijdens de eerste les van week 3 hebben we kennis gemaakt met de database en de Postman-extensie gebruikt. Als groep kregen we van de docent onze eigen database toegewezen. Aan het begin wist ik niet precies hoe ik Postman moest koppelen aan de gebruikte host, maar ik vroeg hulp aan mijn teamgenoten en zij hielpen me hiermee. Ik kon mijn eigen wachtwoord en gebruikersnaam invoeren met behulp van de POST, en dit werd vervolgens weergegeven in GET-verzoeken. Als huiswerk kregen we de opdracht om een formulier te maken met alleen CSS en HTML. Dit was geen moeilijke taak, dus ik had het snel af. Vervolgens moesten we de Fetch API en de Post API toepassen op het gemaakte formulier. Een teamlid had al de CSS en HTML voor de app gemaakt, wij pasten daar de Fetch API en Post API op toe en koppelden deze aan de database.
@@ -40,6 +42,8 @@ In deze week heb ik de homepagina van de app proberen af te maken, hierbij heb i
 
 # **- Week 6**
 Ik heb vooral gewerkt aan de loadingscreen animatie. De basis animatie kon ik in codepen vinden, dit heb ik gebruikt en mijn eigen code en style aan toegepast. Nadat de gewenste uiterlijk was verkregen, heb ik de de loadingscreen toegepast op de homepagina. De loadingscreen krijg je te zien voordat de homepagina inlaadt. 
+
+<img width="250" alt="Schermafbeelding 2024-04-07 220322" src="https://github.com/Tbjamie/project-tech-group/assets/150794944/f08bcb18-b47a-4e13-81a5-9a62e121e1a0">
 
 **probleem:**
 
