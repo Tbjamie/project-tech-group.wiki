@@ -250,13 +250,83 @@ app.post('/login', async (req, res) => {
   })
 ```
 
+En de code voor het aanmaken van een account is:
+
+``` javascript
+
+app.post('/signup', async (req, res) => {
+  let existingUser = await usersCollection.findOne({
+    username: req.body.username
+  })
+  let existingEmail = await usersCollection.findOne({
+    email: req.body.email
+  })
+  if ((existingUser) || (existingEmail)) {
+    console.log("User already exists")
+  } else {
+    console.log("User created")
+    newUser = await usersCollection.insertOne({
+      username: req.body.username,
+      email: req.body.email,
+      genre: "",
+      password: req.body.password,
+      friends: [],
+      recentlypw: [],
+      profilepic: "/images/blankProfile.png",
+      newUser: true,
+      creationDate: new Date().toDateString(),
+      status: ""
+    })
+    const user = await usersCollection.findOne({
+      username: req.body.username
+    })
+    req.session.visited = true
+    req.session.user = user
+    res.redirect('/')
+  }
+})
+
+```
+
+Ten slotte is de code om uit te loggen alsvolgt:
+
+``` javascript
+ app.get('/logout', (req, res) => {
+    req.session.destroy((err) => {
+      if (err) {
+        console.log(err)
+      } else {
+        res.redirect('/')
+      }
+    })
+  })
+```
+Dit is de code waar ik in week 4 & 5 mee bezig ben geweest! Ook had ik in deze week geholpen met de discover page alvast om te zetten naar EJS. Daarnaast heb ik geholpen aan het maken van de discover page (Fetch, ForEach, Data omzetten naar content op de pagina)
+
 ### Welke competenties horen hierbij?
+
+**1. Oriënteren en begrijpen**
+
+Zoals eerder al vermeld staat heb ik erg veel research gedaan naar sessions, zodat ik deze goed kon begrijpen en zodat ik deze ook kon toepassen in mijn eigen werk.
+
+**2. Prototypen en uitwerken**
+
+Ik heb deze week weer veel gecodeerd en gewerkt aan de login pagina en ook aan het maken van een account en het uitloggen.
+Ook heb ik een aantal EJS pagina's aangemaakt en HTML omgezet naar EJS.
+
+**3. Samen ontwerpen**
+
+We hebben sinds deze week ook veel feedback gevraagd en gegeven aan elkaar om zo ons werk te verbeteren en problemen op te lossen als deze er waren. Dit deden we eigenlijk hiervoor ook al een beetje, maar sinds deze week een stuk meer, omdat we nu allemaal veel zaten te werken aan de eindopdracht.
 
 ## Week 6
 
 ### Wat heb ik gedaan?
 
 ### Welke competenties horen hierbij?
+
+**1. Evalueren**
+
+Ik heb deze week hebben we nog eens goed gekeken naar de functionaliteiten van onze website en toen hebben we met zijn allen de conclusie getrokken dat het vinden van een Gamebuddy (De hoofdfunctie) te verstopt zat. Deze zat namelijk eerst als een optie op de community pagina, maar we hebben besloten om de Gamebuddy pagina direct in de navigatie te zetten, zodat deze makkelijk te vinden en te bereiken is.
 
 ## Week 7
 
