@@ -47,7 +47,7 @@ In deze week heb ik de homepagina van de app proberen af te maken, hierbij heb i
 
 **Competentie C. Prototypen en uitwerken**
 
-Ook heb ik de json file gelinkt gekregen aan de html om de benodige data te verkrijgen aan de sliders. De homepagina was hierna grotendeels af. In deze week moest ik vooral veel inhalen omdat ik in week 4 voor een lange tijd ziek was. 
+Ook heb ik de json file gelinkt gekregen aan de html om de benodige data te verkrijgen aan de sliders en heb ik in de json file data toegevoegd zoals het jaar wanneer de games uit zijn gekomen. De homepagina was hierna grotendeels af. In deze week moest ik vooral veel inhalen omdat ik in week 4 voor een lange tijd ziek was. 
 
 **Competentie D. Evalueren**
 
