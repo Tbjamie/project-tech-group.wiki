@@ -1,44 +1,44 @@
-### WEEK 3
+# WEEK 3
 In week 3 ben ik tot nu toe bezig geweest met meer leren over backend en databases. We hebben ook een opdracht gemaakt over databases met de Postman-extensie. Daarnaast hebben we ook met Fetch en Post gewerkt en daardoor geleerd hoe je een JSON-bestand kan lezen en invullen via HTML en JS.
 Ik heb ook een simpele nav bar pagina gemaakt die we gaan koppelen zodat het op elke pagina werkt.
 
-# SAMENWERKING
+### SAMENWERKING
 Ik vind dat we een goede teamsfeer hebben, we hebben goede communicatie en stellen allemaal veel vragen (vooral aan Jamie) als we vastlopen.
 
-# VRAGEN
+### VRAGEN
 Hoe kun je een nav bar pagina linken met een HTML-bestand?
 
-### WEEK 4
+# WEEK 4
 In week 4 ben ik eerst gaan zoeken naar game libraries, maar ik kon niet veel vinden, en als ik ze vond, waren ze gehasht of niet volledig. Dus hebben we besloten om er zelf een te maken in een JSON-bestand. Ik heb eerst even opgeschreven welke data we willen hebben, daarna ben ik met Camil bezig geweest om een formaat te maken voor een paar games. Nadat we het formaat hadden, hebben we aan ChatGPT gevraagd om het formaat in te vullen voor 50 games. Toen we eenmaal een goede start hadden, hebben we een paar dingen aangepast (zoals meerdere genres in arrays zetten en leeftijden aanpassen). Daarna heb ik voor alle games foto's gevonden en het juiste pad in de JSON gezet.
 
-# SAMENWERKING
+### SAMENWERKING
 De samenwerking gaat nog steeds erg goed, als iemand hulp nodig heeft, geven wij allemaal input zodat Jamie niet constant hoeft te helpen.
 
-# LEERDOELEN
+### LEERDOELEN
 Ik heb nu een goed begrip van hoe je een JSON-bestand opzet en hoe het formaat het best werkt.
 
-### WEEK 5
+# WEEK 5
 Ik begon week 5 met onderzoek naar forums en hoe ze in elkaar zitten. Eerst heb ik gekeken naar een paar forums zoals Reddit & Stack Overflow. Later heb ik gekeken naar hoe iemand anders een forum heeft opgezet. Na overleg met mijn team en de docent hebben we besloten om wel een forum te maken, maar het stapsgewijs te doen en liever minder functionaliteit te hebben die wel werkt dan veel functies die niet werken.
 
 Ik ben aan de slag gegaan met alles wat we zouden willen hebben op het forum en heb een concept gemaakt in Adobe XD.
 
-# LEERDOELEN
+### LEERDOELEN
 Kan ik een forum bouwen waar je data invoert en die op andere pagina's kunt bekijken.
 
-# VRAGEN
+### VRAGEN
 Even overleggen met de docent over hoe haalbaar een forum is.
 
-### WEEK 6
+# WEEK 6
 Na een goed concept van vorige week ben ik nu met code aan de slag gegaan. Ik heb na wat moeite en veel proberen een werkende connectie gemaakt met MongoDB zodat ik een formulier kan invullen op de website en die netjes in de database kan zetten.
 
 Er was hier wel een klein probleem dat eigenlijk niets meer werkte, maar dat was snel opgelost door mijn script op de juiste plek te zetten.
 
 Nadat alles werkte, wilde ik het er beter uit laten zien dus ben ik aan de slag gegaan met de CSS om mijn pagina's in dezelfde stijl te zetten als de rest van de app.
 
-# LEERDOELEN
+### LEERDOELEN
 Kan ik de data vanuit de database op de pagina weergeven.
 
-### WEEK 7
+# WEEK 7
 In week 7 wilde ik dat de posts goed te zien waren in een rij.
 
 Ik begon met het stylen van hoe de individuele posts eruit zouden zien. Ik heb dit gedaan door in de code een nep post te maken met tekst. Zodra de styling er goed uitzag, ben ik begonnen om de tekst uit de database te halen. Daar waren een paar problemen. Het lukte me niet om de data direct uit de database op de pagina te zetten.
