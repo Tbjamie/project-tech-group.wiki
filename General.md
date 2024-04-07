@@ -63,7 +63,6 @@ Week 2
 
 In de tweede week werden teams gevormd. De back-enders leerden meer over het back-end systeem, terwijl de front-enders schetsen en wireframes maakten voor het app-concept, waarbij ze nadachten over stijl en gebruikerservaring.
 
-(Kleuren pallet + wireframes uit XD)
 
 Week 3
 
