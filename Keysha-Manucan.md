@@ -48,3 +48,36 @@ Het enige probleem waar ik tegenaan liep was dat de loadingscreen bovenaan de pa
 **Leermoment:**
 - Hulp vragen aan teamgenoten of docent als ik ergens vastloop
 
+# - Week 7
+In deze week heb ik gewerkt aan de zoekbalk voor de "discover" pagina. Het doel is om een bepaalde resultaat te krijgen als je de woorden/termen opzoek, het zou niet moeten uit maken of je in capitaal of kleine letters type. Om dit resultaat te verkrijgen heb ik onderzoek gedaan naar verschillende manieren, naar hoe andere mensen het hebben gemaakt. Zo heb ik bijvoorbeeld een YouTube video gevonden die stap voor stap heel goed uitlegt hoe je de searchbar werkend kan krijgen.
+
+YouTube video link: https://youtu.be/TlP5WIxVirU?si=IBdIs61C6dsIDyqe 
+
+<img width="150" alt="Schermafbeelding 2024-04-07 164357" src="https://github.com/Tbjamie/project-tech-group/assets/150794944/eebf8875-c501-4c7f-ad78-0871feef4dcc">
+<img width="150" alt="Schermafbeelding 2024-04-07 164533" src="https://github.com/Tbjamie/project-tech-group/assets/150794944/0be442b2-8f09-4e38-8e9d-474b6f01690f">
+
+# - Week 8 
+In deze week heb ik samen met Ahmadrizza aan de questions pagina van het matching gedeelte gewerkt. Eerst hadden we alle code van de body van elke HTML-pagina gecombineerd in één pagina, met één sectie per pagina. Nadat alles op één pagina stond, moesten we ervoor zorgen dat er maar één vraag per keer naar verscheen. Met behulp van de gegeven feedback, zijn we erachter gekomen dat we de "fieldset" element het beste daarvoor konden gebruiken. We waren allebei nieuw met dit element dus hebben we onderzoek gedaan naar wat precies een fieldset is 
+
+onderzoek materiaal: 
+- https://stackoverflow.com/questions/611898/jquery-question-how-can-i-break-up-a-multi-part-form-so-that-only-one-fieldset
+
+Na onderzoek ontdekten we dat we een formulier konden structureren met behulp van "fieldset"-elementen voor elke pagina, waarin we een "legend" plaatsten om de inhoud te benoemen. Binnen deze fieldsets organiseerden we de input-elementen, zoals dropdowns voor genre en taal, een zoekbalk voor favoriete games, en radioknoppen voor platforms. Elk fieldset kreeg een unieke "id" voor JavaScript, zodat we één pagina tegelijk konden weergeven en de rest verborgen met "display: none". We voegden event listeners toe aan de "Volgende" en "Vorige" knoppen voor navigatie.
+
+Eerst hadden we de pagina met antwoorden niet in een fieldset geplaatst, maar in een section. Later bleef deze pagina altijd zichtbaar, zelfs na het navigeren. Uiteindelijk hebben we deze ook in een fieldset gezet met een aparte "id" voor de JavaScript.
+
+Ook heb ik in deze week de prijzen toegevoegd voor alle games, zodat ik de discount functie op de homepagina werkend kon maken. Met behulp van de gegeven feedback kwam ik erachter dat JavaScript automatisch de korting kan verekenen. Hier heb ik eerst onderzoek naar gedaan. 
+
+onderzoek materiaal: 
+- https://stackoverflow.com/questions/37593889/calculate-percentage-in-javascript
+
+Ik wilde dat hij de nieuwe prijs, oude prijs en korting vertoonde. Dit heb ik gedaan door html toe te voegen met behulp van JavaScript. Verder moesten de gratis games niet worden vertoond dus dit moest ik eruit filteren, hierbij heb ik hulp aan mijn team genoten gevraagd.
+
+<img width="250" alt="Schermafbeelding 2024-04-07 215008" src="https://github.com/Tbjamie/project-tech-group/assets/150794944/5c1b94e8-a4d8-49dd-9e1c-364f6cbd1504">
+
+filter code:
+const pricedGames = games.filter((game) => game.price !== 0);
+
+De rest van de week heb ik geholpen bij het aanpassen van kleine fouten op verschillende pagina's. 
+ 
+
