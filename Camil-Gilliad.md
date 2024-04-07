@@ -19,3 +19,5 @@ Dit heb ik geoefend doormiddel van de login en registratie werkend te maken met 
 
 ## De database van Ivo installeren
 Het database installeren was iets dat voor velen iets heel nieuws was. We meoesten voor het eerst aan de slag met de terminal en daar verschillende dingen installeren zoals NPM en NODE JS. 
+# Week 3
+In week 3 zijn we verder gegaan met het oefenen met formulieren en met GET en POST. Tijdens deze week hebben we geleerd hoe we gebruik moeten maken van een API. 
