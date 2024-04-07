@@ -335,6 +335,9 @@ In week 6 hadden we de hele week om te werken met ons groepje/aan ons eigen opdr
 
 Ik begon met het aanmaken van een route voor deze pagina en ik merkte dat ik steeds beter begon te worden in de Backend code en ook in het maken van templates. Ik ben begonnen met het weergeven van de username en email en een optie om uit te loggen. Daarna was ik aan de slag gegaan met het maken van de pagina om je account te updaten. Hier liep ik tegen een stukje code op die niet wou werken, maar dit heb ik met de docent (Ivo) kunnen oplossen in week 8. In de tussentijd had ik wel al de logica en controles gecodeerd waardoor het wel al zo goed als werkte. 
 
+<img width="191" alt="Screenshot 2024-04-08 at 01 05 58" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/5cb2de22-cc12-468c-a2a9-ea4c8e01e495">
+Uiteindelijke versie van de account page (Ik was vergeten eerder een screenshot te maken)
+
 Toen heb ik tussendoor geholpen aan de detail pagina voor elke game. Ik heb deze omgezet in EJS en een paar kleine aanpassingen gedaan. Ook heb ik Sander geholpen met het designen van de Forum pagina. Dit hebben we samen in een Adobe XD bestand gemaakt en ziet er als volgt uit:
 
 ![Screenshot 2024-04-08 at 00 50 25](https://github.com/Tbjamie/project-tech-group/assets/144114217/0676ea07-6b60-4930-939f-37c34cdc7471)
