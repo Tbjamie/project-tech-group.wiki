@@ -409,7 +409,7 @@ Ook heb ik de zoekbalk werkend gemaakt op de forum pagina waardoor je kan zoeken
 
 Ook heb ik een deel van de homepage een nieuw design gegeven (Vooral de card swiper bovenaan de homepage)
 
-<img width="334" alt="Screenshot 2024-04-08 at 02 16 40" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/d131a263-dafc-4773-be8b-e6a10e379b9c">
+<img width="191" alt="Screenshot 2024-04-08 at 02 16 40" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/d131a263-dafc-4773-be8b-e6a10e379b9c">
 
 Ook heb ik veel details op de homepage zowel als de discover en detail page toegevoegd/aangepast. Zoals de page title bijvoorbeeld.
 
@@ -418,6 +418,18 @@ Ook heb ik deze week eindelijk de account pagina volledig af kunnen maken! Mijn 
 Ook heb ik een aantal pop-up meldingen gemaakt waar ik mee bezig was en een tutorial scherm, maar deze zijn uiteindelijk uitgecomment in de code gebleven, omdat er dus opeens nog super veel te doen bleek. Ook heb ik zoals boven in de screenshot te zien is een detail pagina gemaakt voor het forum waar je iemands bericht kan zien en alle reacties die op dat bericht gepost zijn.
 
 ### Welke competenties horen hierbij?
+
+**1. Prototypen en uitwerken**
+
+Ik heb deze week super veel gecodeerd en ik heb veel pagina's gemaakt. Daarnaast heb ik last-minute nog het forum weten te regelen en heb ik andere pagina's ook nog kunnen verbeteren. Dit allemaal past goed bij de competentie prototypen en uitwerken!
+
+**2. Evalueren**
+
+We hebben met ons groepje nog in een call gekeken of deze app wel echt voldoet aan de opdracht en daarnaast hebben we ook de gekregen feedback verwerkt om zo onze website te verbeteren.
+
+**3. Samen ontwerpen **
+
+We hebben in deze laatste week veel contact gehad en constant hulp en feedback gevraagd en ik heb hierbij proberen zo goed mogelijk te helpen. Dit past dus goed bij de competentie Samen ontwerpen!
 
 ## Wat als ik een extra week had?
 
