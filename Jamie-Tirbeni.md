@@ -397,11 +397,11 @@ Ik heb daarom deze week super hard gewerkt om het forum werkend te krijgen. Hier
 
 Het forum ziet er nu zo uit:
 
-<img width="375" alt="Screenshot 2024-04-08 at 02 13 45" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/69079481-44a4-46f6-92d9-4e6601e51f2b">
+<img width="191" alt="Screenshot 2024-04-08 at 02 13 45" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/69079481-44a4-46f6-92d9-4e6601e51f2b">
 
 <img width="191" alt="Screenshot 2024-04-08 at 02 14 10" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/e4d87a32-0904-4f31-9934-f98d4bb6b71a">
 
-<img width="381" alt="Screenshot 2024-04-08 at 02 14 30" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/749b5489-471b-48fd-a172-1da11a4b0804">
+<img width="191" alt="Screenshot 2024-04-08 at 02 14 30" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/749b5489-471b-48fd-a172-1da11a4b0804">
 
 Ook heb ik de zoekbalk werkend gemaakt op de forum pagina waardoor je kan zoeken voor een bepaalde post:
 
