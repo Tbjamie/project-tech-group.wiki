@@ -427,7 +427,7 @@ Ik heb deze week super veel gecodeerd en ik heb veel pagina's gemaakt. Daarnaast
 
 We hebben met ons groepje nog in een call gekeken of deze app wel echt voldoet aan de opdracht en daarnaast hebben we ook de gekregen feedback verwerkt om zo onze website te verbeteren.
 
-**3. Samen ontwerpen **
+**3. Samen ontwerpen**
 
 We hebben in deze laatste week veel contact gehad en constant hulp en feedback gevraagd en ik heb hierbij proberen zo goed mogelijk te helpen. Dit past dus goed bij de competentie Samen ontwerpen!
 
