@@ -336,6 +336,7 @@ In week 6 hadden we de hele week om te werken met ons groepje/aan ons eigen opdr
 Ik begon met het aanmaken van een route voor deze pagina en ik merkte dat ik steeds beter begon te worden in de Backend code en ook in het maken van templates. Ik ben begonnen met het weergeven van de username en email en een optie om uit te loggen. Daarna was ik aan de slag gegaan met het maken van de pagina om je account te updaten. Hier liep ik tegen een stukje code op die niet wou werken, maar dit heb ik met de docent (Ivo) kunnen oplossen in week 8. In de tussentijd had ik wel al de logica en controles gecodeerd waardoor het wel al zo goed als werkte. 
 
 <img width="191" alt="Screenshot 2024-04-08 at 01 05 58" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/5cb2de22-cc12-468c-a2a9-ea4c8e01e495">
+
 Uiteindelijke versie van de account page (Ik was vergeten eerder een screenshot te maken)
 
 Toen heb ik tussendoor geholpen aan de detail pagina voor elke game. Ik heb deze omgezet in EJS en een paar kleine aanpassingen gedaan. Ook heb ik Sander geholpen met het designen van de Forum pagina. Dit hebben we samen in een Adobe XD bestand gemaakt en ziet er als volgt uit:
@@ -369,11 +370,52 @@ Ik heb een design gemaakt voor de forum pagina's en dit draagt bij aan het verbe
 
 ### Wat heb ik gedaan?
 
+In week 7 ben ik helaas de hele week ziek geweest. Ik heb daarom deze week niet veel kunnen doen, maar ik heb wel een aantal keren gebeld met groepsleden om hun zo te helpen met hun code en/of iets te bespreken over de eindopdracht. Tijdens deze week heb ik wel geprobeerd om het account editen af te maken, maar dit wou helaas niet lukken dus heb ik de vraag meegenomen naar de eerst volgende les.
+
 ### Welke competenties horen hierbij?
+
+**1. Samen ontwerpen**
+
+We hebben sinds week 5 veel feedback gevraagd en gegeven aan elkaar om zo ons werk te verbeteren en problemen op te lossen als deze er waren. Dit deden we eigenlijk hiervoor ook al een beetje, maar sinds week 5 een stuk meer, omdat we nu allemaal veel zaten te werken aan de eindopdracht.
+
+**2. Prototypen en uitwerken**
+
+Ik heb deze week teamgenoten geholpen met hun code en daarnaast ben ik verder gegaan met het uitwerken van de account pagina. Dit draagt dus bij aan de competentie prototypen en uitwerken.
+
+**3. Evalueren**
+
+Deze week hebben we nog eens goed naar onze web app gekeken om te kijken of we nog belangrijke structurele aanpassingen moeten maken, maar we waren uiteindelijk tevreden met de structuur die we nu hebben. Dit past dus bij de competentie evalueren.
+
 
 ## Week 8
 
 ### Wat heb ik gedaan?
+
+In week 8 liepen ik en Camil helaas tegen slecht nieuws aan. In de les halverwege de week bleek het dat de Homepage nog niet werkte wat eerst van wel werd gezegd. De gamebuddy pagina was nog steeds niet af en het forum was ook niet af en ik had wel een bericht gekregen van Sander dat hij ziek is en daarom niet door kon werken aan het forum. Ik heb daarom in deze laatste week ook het forum op mij genomen en hierdoor heb ik helaas geen tijd meer gehad voor andere leuke features (Zie "Wat als ik een extra week had").
+
+Ik heb daarom deze week super hard gewerkt om het forum werkend te krijgen. Hierbij heeft Camil mij geholpen met de EJS en ik heb ook de EJS gemaakt en alles wat in de server.js staat hebt ik ook gemaakt. Het is me uiteindelijk wel gelukt om het forum aan de praat te krijgen dus het is nu gelukkig een volledig werkende pagina (Een paar details ontbreken).
+
+Het forum ziet er nu zo uit:
+
+<img width="375" alt="Screenshot 2024-04-08 at 02 13 45" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/69079481-44a4-46f6-92d9-4e6601e51f2b">
+
+<img width="191" alt="Screenshot 2024-04-08 at 02 14 10" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/e4d87a32-0904-4f31-9934-f98d4bb6b71a">
+
+<img width="381" alt="Screenshot 2024-04-08 at 02 14 30" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/749b5489-471b-48fd-a172-1da11a4b0804">
+
+Ook heb ik de zoekbalk werkend gemaakt op de forum pagina waardoor je kan zoeken voor een bepaalde post:
+
+<img width="191" alt="Screenshot 2024-04-08 at 02 15 36" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/bf8c995c-13ae-4cb9-912f-6a953b4c9385">
+
+Ook heb ik een deel van de homepage een nieuw design gegeven (Vooral de card swiper bovenaan de homepage)
+
+<img width="334" alt="Screenshot 2024-04-08 at 02 16 40" src="https://github.com/Tbjamie/project-tech-group/assets/144114217/d131a263-dafc-4773-be8b-e6a10e379b9c">
+
+Ook heb ik veel details op de homepage zowel als de discover en detail page toegevoegd/aangepast. Zoals de page title bijvoorbeeld.
+
+Ook heb ik deze week eindelijk de account pagina volledig af kunnen maken! Mijn vraag was door de docent (Ivo) beantwoord en ik heb er daarna eindelijk voor kunnen zorgen dat je je account kan aanpassen. Ook heb ik daarna de functie werkend gemaakt om een status toe te voegen of aan te passen. Toen heb ik ook ervoor gezorgd dat er te zien is sinds wanneer je lid bent van GameSphere. 
+
+Ook heb ik een aantal pop-up meldingen gemaakt waar ik mee bezig was en een tutorial scherm, maar deze zijn uiteindelijk uitgecomment in de code gebleven, omdat er dus opeens nog super veel te doen bleek. Ook heb ik zoals boven in de screenshot te zien is een detail pagina gemaakt voor het forum waar je iemands bericht kan zien en alle reacties die op dat bericht gepost zijn.
 
 ### Welke competenties horen hierbij?
 
